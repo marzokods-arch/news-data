@@ -1,13 +1,26 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T21:18:08.309Z",
-    "total": 337,
+    "generated_at": "2026-12-07T02:38:40.640Z",
+    "total": 338,
     "processed_feeds": 24,
     "discovered_feeds": 84,
     "sports_processed_every_run": true,
     "shard_of": 5,
     "shard_index": 3,
     "results": [
+      {
+        "name": "BBC Sport",
+        "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+        "homepage": "https://www.bbc.com/sport",
+        "lang": "en",
+        "region": "global",
+        "cats": [
+          "sports"
+        ],
+        "taken": 54,
+        "error": null,
+        "notModified": false
+      },
       {
         "name": "Engadget",
         "url": "https://www.engadget.com/category/news/feed/",
@@ -22,28 +35,15 @@
         "notModified": false
       },
       {
-        "name": "Sky News Arabia Varieties",
-        "url": "https://www.skynewsarabia.com/rss/varieties.xml",
-        "homepage": "https://www.skynewsarabia.com/varieties",
-        "lang": "ar",
-        "region": "gulf",
-        "cats": [
-          "lifestyle"
-        ],
-        "taken": 100,
-        "error": null,
-        "notModified": false
-      },
-      {
-        "name": "BBC Sport",
-        "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-        "homepage": "https://www.bbc.com/sport",
+        "name": "BBC Culture",
+        "url": "https://www.bbc.com/culture/feed.rss",
+        "homepage": "https://www.bbc.com/culture/feed.rss",
         "lang": "en",
         "region": "global",
         "cats": [
-          "sports"
+          "general"
         ],
-        "taken": 53,
+        "taken": 9,
         "error": null,
         "notModified": false
       },
@@ -61,45 +61,6 @@
         "notModified": false
       },
       {
-        "name": "Youm7 Sports",
-        "url": "https://www.youm7.com/rss/rss",
-        "homepage": "https://www.youm7.com/Section/298/1/رياضة",
-        "lang": "ar",
-        "region": "egypt",
-        "cats": [
-          "sports"
-        ],
-        "taken": 0,
-        "error": "TypeError: Cannot convert argument to a ByteString because the character at index 36 has a value of 1585 which is greater than 255.",
-        "notModified": false
-      },
-      {
-        "name": "BBC Culture",
-        "url": "https://www.bbc.com/culture/feed.rss",
-        "homepage": "https://www.bbc.com/culture/feed.rss",
-        "lang": "en",
-        "region": "global",
-        "cats": [
-          "general"
-        ],
-        "taken": 9,
-        "error": null,
-        "notModified": false
-      },
-      {
-        "name": "Kooora",
-        "url": "https://feeds.footballco.com/kooora/feed/6p5bsxot7te8yick",
-        "homepage": "https://www.kooora.com/",
-        "lang": "ar",
-        "region": "mena",
-        "cats": [
-          "sports"
-        ],
-        "taken": 20,
-        "error": null,
-        "notModified": false
-      },
-      {
         "name": "Wired",
         "url": "https://www.wired.com/feed/rss",
         "homepage": "https://www.wired.com/feed/rss",
@@ -110,19 +71,6 @@
         ],
         "taken": 44,
         "error": null,
-        "notModified": false
-      },
-      {
-        "name": "Youm7 — منوعات",
-        "url": "https://www.youm7.com/rss/SectionRss?SectionID=89",
-        "homepage": "https://www.youm7.com/rss/SectionRss?SectionID=89",
-        "lang": "ar",
-        "region": "global",
-        "cats": [
-          "general"
-        ],
-        "taken": 0,
-        "error": "RangeError: Invalid time value",
         "notModified": false
       },
       {
@@ -139,29 +87,42 @@
         "notModified": false
       },
       {
-        "name": "Youm7 - رياضة",
-        "url": "https://www.youm7.com/rss/SectionRss?SectionID=298",
-        "homepage": "https://www.youm7.com/rss/SectionRss?SectionID=298",
-        "lang": "ar",
-        "region": "global",
-        "cats": [
-          "general"
-        ],
-        "taken": 0,
-        "error": "RangeError: Invalid time value",
-        "notModified": false
-      },
-      {
-        "name": "Nature — Latest",
-        "url": "https://www.nature.com/nature.rss",
-        "homepage": "https://www.nature.com/nature.rss",
+        "name": "Live Science",
+        "url": "https://www.livescience.com/feeds/all",
+        "homepage": "https://www.livescience.com/feeds/all",
         "lang": "en",
         "region": "global",
         "cats": [
           "general"
         ],
+        "taken": 43,
+        "error": null,
+        "notModified": false
+      },
+      {
+        "name": "Youm7 Sports",
+        "url": "https://www.youm7.com/rss/rss",
+        "homepage": "https://www.youm7.com/Section/298/1/رياضة",
+        "lang": "ar",
+        "region": "egypt",
+        "cats": [
+          "sports"
+        ],
         "taken": 0,
-        "error": "Error: HTTP 304",
+        "error": "TypeError: Cannot convert argument to a ByteString because the character at index 36 has a value of 1585 which is greater than 255.",
+        "notModified": false
+      },
+      {
+        "name": "Kooora",
+        "url": "https://feeds.footballco.com/kooora/feed/6p5bsxot7te8yick",
+        "homepage": "https://www.kooora.com/",
+        "lang": "ar",
+        "region": "mena",
+        "cats": [
+          "sports"
+        ],
+        "taken": 20,
+        "error": null,
         "notModified": false
       },
       {
@@ -178,15 +139,54 @@
         "notModified": false
       },
       {
-        "name": "Live Science",
-        "url": "https://www.livescience.com/feeds/all",
-        "homepage": "https://www.livescience.com/feeds/all",
+        "name": "Nature — Latest",
+        "url": "https://www.nature.com/nature.rss",
+        "homepage": "https://www.nature.com/nature.rss",
         "lang": "en",
         "region": "global",
         "cats": [
           "general"
         ],
-        "taken": 43,
+        "taken": 0,
+        "error": "Error: HTTP 304",
+        "notModified": false
+      },
+      {
+        "name": "Youm7 — منوعات",
+        "url": "https://www.youm7.com/rss/SectionRss?SectionID=89",
+        "homepage": "https://www.youm7.com/rss/SectionRss?SectionID=89",
+        "lang": "ar",
+        "region": "global",
+        "cats": [
+          "general"
+        ],
+        "taken": 0,
+        "error": "RangeError: Invalid time value",
+        "notModified": false
+      },
+      {
+        "name": "Youm7 - رياضة",
+        "url": "https://www.youm7.com/rss/SectionRss?SectionID=298",
+        "homepage": "https://www.youm7.com/rss/SectionRss?SectionID=298",
+        "lang": "ar",
+        "region": "global",
+        "cats": [
+          "general"
+        ],
+        "taken": 0,
+        "error": "RangeError: Invalid time value",
+        "notModified": false
+      },
+      {
+        "name": "Sky News Arabia Varieties",
+        "url": "https://www.skynewsarabia.com/rss/varieties.xml",
+        "homepage": "https://www.skynewsarabia.com/varieties",
+        "lang": "ar",
+        "region": "gulf",
+        "cats": [
+          "lifestyle"
+        ],
+        "taken": 100,
         "error": null,
         "notModified": false
       },
@@ -194,32 +194,6 @@
         "name": "National Geographic — Environment",
         "url": "https://www.nationalgeographic.com/content/ngdotcom/en_us/environment/_jcr_content/feed.rss",
         "homepage": "https://www.nationalgeographic.com/content/ngdotcom/en_us/environment/_jcr_content/feed.rss",
-        "lang": "en",
-        "region": "global",
-        "cats": [
-          "general"
-        ],
-        "taken": 0,
-        "error": "Error: HTTP 404",
-        "notModified": false
-      },
-      {
-        "name": "Medical News Today",
-        "url": "https://www.medicalnewstoday.com/rss",
-        "homepage": "https://www.medicalnewstoday.com/rss",
-        "lang": "en",
-        "region": "global",
-        "cats": [
-          "general"
-        ],
-        "taken": 0,
-        "error": "Error: HTTP 404",
-        "notModified": false
-      },
-      {
-        "name": "Gulf News — Lifestyle",
-        "url": "https://gulfnews.com/lifestyle/rss",
-        "homepage": "https://gulfnews.com/lifestyle/rss",
         "lang": "en",
         "region": "global",
         "cats": [
@@ -240,6 +214,32 @@
         ],
         "taken": 0,
         "error": "Error: HTTP 304",
+        "notModified": false
+      },
+      {
+        "name": "Gulf News — Lifestyle",
+        "url": "https://gulfnews.com/lifestyle/rss",
+        "homepage": "https://gulfnews.com/lifestyle/rss",
+        "lang": "en",
+        "region": "global",
+        "cats": [
+          "general"
+        ],
+        "taken": 0,
+        "error": "Error: HTTP 404",
+        "notModified": false
+      },
+      {
+        "name": "Medical News Today",
+        "url": "https://www.medicalnewstoday.com/rss",
+        "homepage": "https://www.medicalnewstoday.com/rss",
+        "lang": "en",
+        "region": "global",
+        "cats": [
+          "general"
+        ],
+        "taken": 0,
+        "error": "Error: HTTP 404",
         "notModified": false
       },
       {
@@ -269,6 +269,19 @@
         "notModified": false
       },
       {
+        "name": "Assabah Sports (MA)",
+        "url": "https://www.assabah.ma/feed/",
+        "homepage": "https://www.assabah.ma/feed/",
+        "lang": "en",
+        "region": "global",
+        "cats": [
+          "general"
+        ],
+        "taken": 0,
+        "error": "Error: HTTP 403",
+        "notModified": false
+      },
+      {
         "name": "ArabiaWeather — مقالات",
         "url": "https://www.arabiaweather.com/en/rss",
         "homepage": "https://www.arabiaweather.com/en/rss",
@@ -295,19 +308,6 @@
         "notModified": false
       },
       {
-        "name": "Assabah Sports (MA)",
-        "url": "https://www.assabah.ma/feed/",
-        "homepage": "https://www.assabah.ma/feed/",
-        "lang": "en",
-        "region": "global",
-        "cats": [
-          "general"
-        ],
-        "taken": 0,
-        "error": "Error: HTTP 403",
-        "notModified": false
-      },
-      {
         "name": "Khaleej Times - Lifestyle",
         "url": "https://www.khaleejtimes.com/rss/lifestyle",
         "homepage": "https://www.khaleejtimes.com/rss/lifestyle",
@@ -323,6 +323,598 @@
     ]
   },
   "items": [
+    {
+      "id": "82fcaebc9bdb1ef3",
+      "title": "8 Chefs Share What They Always Buy From Trader Joe’s",
+      "link": "https://www.delish.com/food/a74615246/favorite-trader-joes-products-that-chefs-buy/",
+      "summary": "Even the pros appreciate a good shortcut.",
+      "body": null,
+      "image": "https://hips.hearstapps.com/hmg-prod/images/5d215e0c-6ea7-4381-a9a7-e6d4f33d01b2.jpeg",
+      "pubDate": "2026-12-07T01:46:41.000Z",
+      "source": {
+        "name": "Delish",
+        "homepage": "https://www.delish.com/rss/all.xml/"
+      },
+      "lang": "en",
+      "category": "general",
+      "region": "global"
+    },
+    {
+      "id": "f3786cab6199087c",
+      "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+      "link": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+      "summary": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
+      "body": "One of your PC&#39;s most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
+      "image": "https://www.engadget.com/img/gallery/why-its-important-to-change-your-pcs-thermal-paste-and-how-to-know-its-time/l-intro-1796320030.jpg",
+      "pubDate": "2026-12-07T01:30:00.000Z",
+      "source": {
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
+      },
+      "lang": "en",
+      "category": "technology",
+      "region": "global"
+    },
+    {
+      "id": "e3d7cdca3cce66dc",
+      "title": "What is screen discoloration and can it be fixed?",
+      "link": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/",
+      "summary": "Tired of looking at a screen that's tinted yellow or pink? It's time to run some diagnostics to see if it's the display or something in your system's settings.",
+      "body": "Tired of looking at a screen that&#39;s tinted yellow or pink? It&#39;s time to run some diagnostics to see if it&#39;s the display or something in your system&#39;s settings.",
+      "image": "https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/l-intro-1796153179.jpg",
+      "pubDate": "2026-12-07T01:00:00.000Z",
+      "source": {
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
+      },
+      "lang": "en",
+      "category": "technology",
+      "region": "global"
+    },
+    {
+      "id": "1e5addb620d7776c",
+      "title": "The one PC part you should never buy used or refurbished",
+      "link": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
+      "summary": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.",
+      "body": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.",
+      "image": "https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg",
+      "pubDate": "2026-12-07T00:45:00.000Z",
+      "source": {
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
+      },
+      "lang": "en",
+      "category": "technology",
+      "region": "global"
+    },
+    {
+      "id": "ee519a716eff6be3",
+      "title": "Trump wins third UK Championship title",
+      "link": "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Judd Trump sweeps to a 10-6 victory over China's Wu Yize in the final of the UK Championships at the York Barbican. The 37-year-old Englishman has now won three UK titles and will rise to third in the rankings.",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-07T00:17:33.000Z",
+      "source": {
+        "name": "BBC Sport",
+        "homepage": "https://www.bbc.com/sport"
+      },
+      "lang": "en",
+      "category": "sports",
+      "region": "global"
+    },
+    {
+      "id": "ade754fb87eec37f",
+      "title": "Were Sunderland 'lucky' with penalty decisions?",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-07T00:03:34.000Z",
+      "source": {
+        "name": "BBC Sport",
+        "homepage": "https://www.bbc.com/sport"
+      },
+      "lang": "en",
+      "category": "sports",
+      "region": "global"
+    },
+    {
+      "id": "51d4383c63c7d057",
+      "title": "Can anyone catch Arsenal in Premier League title race?",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+      "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-06T23:45:07.000Z",
+      "source": {
+        "name": "BBC Sport",
+        "homepage": "https://www.bbc.com/sport"
+      },
+      "lang": "en",
+      "category": "sports",
+      "region": "global"
+    },
+    {
+      "id": "c992a3a33cc117ce",
+      "title": "يوسف النصيري قد يرحل إلى الاتحاد وعرض قطري يلوح في الأفق",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%8A%D9%88%D8%B3%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D9%8A%D8%B1%D9%8A-%D9%82%D8%AF-%D9%8A%D8%B1%D8%AD%D9%84-%D8%A7%D9%95%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%88%D8%B9%D8%B1%D8%B6-%D9%82%D8%B7%D8%B1%D9%8A-%D9%8A%D9%84%D9%88%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%94%D9%81%D9%82/blt195d876ddf344a24?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "دخل المغربي يوسف النصيري، مهاجم فريق الاتحاد، دائرة اهتمامات أحد أندية الدوري القطري، الذي يدرس إمكانية التعاقد معه خلال فترة الانتقالات الشتوية المقبلة، في إطار مساعيه لتدعيم خط الهجوم بصفقة قوية، مستفيدًا من الغموض المحيط بمستقبل اللاعب مع العميد.",
+      "body": "دخل المغربي يوسف النصيري، مهاجم فريق الاتحاد، دائرة اهتمامات أحد أندية الدوري القطري، الذي يدرس إمكانية التعاقد معه خلال فترة الانتقالات الشتوية المقبلة، في إطار مساعيه لتدعيم خط الهجوم بصفقة قوية، مستفيدًا من الغموض المحيط بمستقبل اللاعب مع العميد. ويتابع النادي القطري موقف المهاجم المغربي عن قرب، تمهيدًا للتحرك من أجل ضمه في يناير، خاصة أن النصيري يمتلك خبرات كبيرة على المستويين الأوروبي والدولي، بعدما خاض تجارب احترافية في أكثر من دوري، قبل انتقاله إلى الاتحاد. اقرأ أيضًا.. مورينيو في قفص الاتهام.. هل خذلت أفكاره ريال مدريد أم تشواميني نصب الفخ؟ ورغم الاهتمام القطري، لا تبدو مغادرة النصيري لصفوف الاتحاد أمرًا سهلًا، في ظل تمسك الإدارة باستمرار اللاعب خلال النصف الثاني من الموسم، وعدم وجود رغبة مبدئية في التفريط بأحد عناصر الخط الأمامي في منتصف الموسم، إلا إذا وصلت عروض مالية تتناسب مع قيمة الصفقة وتطلعات النادي. الاتحاد يحدد شروط رحيل النصيري تفضل إدارة الاتحاد الاحتفاظ بالمهاجم المغربي، خصوصًا مع حاجة الفريق إلى الاستقرار الهجومي خلال المرحلة المقبلة، لكنها في الوقت نفسه لا تغلق الباب أمام دراسة أي عرض رسمي قد يصل للتعاقد معه. وترتبط موافقة الاتحاد على رحيل النصيري بالحصول على مقابل مالي مناسب، إذ لا ترغب الإدارة في خسارة خدماته دون تحقيق استفادة اقتصادية تتماشى مع قيمة اللاعب…",
+      "image": null,
+      "pubDate": "2026-12-06T23:36:08.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "b8fe10a6dece2e24",
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-06T23:27:20.000Z",
+      "source": {
+        "name": "BBC Sport",
+        "homepage": "https://www.bbc.com/sport"
+      },
+      "lang": "en",
+      "category": "sports",
+      "region": "global"
+    },
+    {
+      "id": "132df705c00ca9e7",
+      "title": "مصر.. \"نوة قاسم\" تغرق الطرق.. ومصير الدراسة يثير التساؤلات",
+      "link": "https://www.skynewsarabia.com/varieties/1909362-%D9%85%D8%B5%D8%B1-%D9%86%D9%88%D8%A9-%D9%82%D8%A7%D8%B3%D9%85-%D8%AA%D8%BA%D8%B1%D9%82-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D9%88%D9%85%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B3%D8%A7%D8%A4%D9%84%D8%A7%D8%AA",
+      "summary": "دفعت موجة من الطقس غير المستقر تضرب شمالي مصر أربع محافظات إلى تعطيل الدراسة، الأحد، بعدما تسببت الأمطار الغزيرة في غمر أجزاء من الطرق والشوارع بالمياه، وسط تساؤلات بشأن احتمالات امتداد القرار إلى محافظات أخرى خلال الأيام المقبلة.",
+      "body": null,
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909361/95/53/1-1909361.jpeg",
+      "pubDate": "2026-12-06T23:14:03.000Z",
+      "source": {
+        "name": "Sky News Arabia Varieties",
+        "homepage": "https://www.skynewsarabia.com/varieties"
+      },
+      "lang": "ar",
+      "category": "weather",
+      "region": "gulf"
+    },
+    {
+      "id": "e23edbb6b0b3b449",
+      "title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix",
+      "link": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+      "summary": "Did Samsung's One UI 9 update leave your Galaxy phone lagging? Find out why post-update slowdowns happen and how to restore smooth performance.",
+      "body": "Did Samsung&#39;s One UI 9 update leave your Galaxy phone lagging? Find out why post-update slowdowns happen and how to restore smooth performance.",
+      "image": "https://www.engadget.com/img/gallery/samsungs-one-ui-9-update-may-have-slowed-your-phone-down-but-theres-a-fix/l-intro-1796294600.jpg",
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": {
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
+      },
+      "lang": "en",
+      "category": "technology",
+      "region": "global"
+    },
+    {
+      "id": "ef1615c490a6736f",
+      "title": "جدول ترتيب هدافي الدوري الإسباني 2026-2027",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D9%87%D8%AF%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-2026-2027/bltb75236d10618c5ef?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "تعرف على هدافي الدوري الإسباني 2026-2027",
+      "body": "تعرف على هدافي الدوري الإسباني 2026-2027 لا يقل الدوري الإسباني إثارة عن نظيره الإنجليزي، بل يتميز بطابعه الفني وسحره الخاص الذي يجذب عشاق الكرة حول العالم. كل جولة تحمل معها مفاجآت وتقلبات، وسط تنافس محتدم بين كبار القارة: برشلونة، ريال مدريد، وأتلتيكو مدريد، إلى جانب فرق طموحة تسعى لكسر الهيمنة التقليدية. نجح نادي برشلونة في التتويج بلقب الدوري الإسباني لموسم 2025-2026، تحت قيادة المدرب الألماني هانزي فليك. لكن ذلك لم يمنع النجم الفرنسي كيليان مبابي من خطف الأضواء على المستوى الفردي، بعدما نجح في حسم صراع هداف الليجا في الموسم المنصرم رغم حلول فريقه وصيفًا لبرشلونة. وفي الأسطر التالية نتعرف سويًا على ترتيب هدافي الدوري الإسباني موسم 2026-2027. هدافي الدوري الإسباني 2026-2027: مهرجان أهداف في مباراة أتلتيكو مدريد وريال بيتيس الترتيب اللاعب الفريق عدد الأهداف 1 رافينيا برشلونة 21 2 كيليان مبابي ريال مدريد 14 3 ياسر زبيري راسينج سانتاندير 13 4 لامين يامال برشلونة 12 5 أنتي بوديمير أوساسونا 10 6 فيرمين لوبيز برشلونة 8 6 روبرتو فيرنانديز إسبانيول 8 8 سيرجيو كاميلو رايو فايكانو 7 8 أدريان نينيو مالاجا 7 8 بيير إيميريك أوباميانج ديبورتيفو لاكورونيا 7 8 لوكاس بويي ألافيس 7 8 أليكس باينا أتلتيكو مدريد 7 8 أليخاندرو جريمالدو أتلتيكو مدريد 7 14 فيرناندو نينو إلتشي 6 14 جورج ميكوتادزي فياري…",
+      "image": null,
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "665c4a802173e594",
+      "title": "جدول مباريات الدوري المغربي 2026-2027.. القنوات الناقلة والترتيب",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-2026-2027-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8/blt0e67d00da3b963dd?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "مواعيد المباريات، الملاعب، القنوات الناقلة وكل ما تريد معرفته عن كل جولات الدوري المغربي 2026-2027..",
+      "body": "مواعيد المباريات، الملاعب، القنوات الناقلة وكل ما تريد معرفته عن كل جولات الدوري المغربي 2026-2027.. انطلق الموسم الجديد من الدوري المغربي (البطولة الوطنية المغربية) 2026-2027 في ظل ترقب جماهيري بعدما تمكن المغرب الفاسي من حسم لقب الموسم الماضي 2025-2026. ومما لا شك فيه، يعد الدوري المغربي أحد أكثر بطولات كرة القدم متابعة على مستوى العالم العربي، بفضل المنافسة الشرسة بين الأندية الكبرى وتوج المغرب الفاسي بلقب الدوري الموسم الماضي، لذا من المنتظر أن يشهد الموسم الجديد منافسة شرسة مع نهضة بركان الجيش الملكي والوداد والرجاء. وفي هذا التقرير، نستعرض لكم جدول مباريات الدوري المغربي 2026-2027، القنوات الناقلة والترتيب جدول ترتيب الدوري المغربي 2026-2027 ما القنوات الناقلة لمباريات الدوري المغربي 2026-2027؟ تمتلك شبكة \"الرياضية\" المغربية حقوق بث الدوري المغربي عبر شاشتها لقاطني الشرق الأوسط وشمال إفريقيا. كيف تشاهد البث المباشر لمباريات الدوري المغربي 2026-2027 عبر الإنترنت؟ وإن كنت ترغب في مشاهدة البث المباشر لمباريات الدوري المغربي عبر الإنترنت، فيمكن متابعة قناة \"الرياضية\" على يوتيوب . جدول مباريات الدوري المغربي 2026-2027 - الجولة 9 المباراة الموعد النتيجة الملعب حسنة أكادير - وداد تمارة السبت 5 ديسمبر 2026 16:00 المغرب، 19:00 السعودية 1-2 أدرار نهضة الزمامرة - الوداد الأحد 6 ديسمبر …",
+      "image": null,
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "f78cf27654e3967d",
+      "title": "ترتيب دوري الدرجة الأولى السعودي 2026-2027.. جدول المباريات والقنوات الناقلة",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85/%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%A7%D9%94%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-2026-2027--%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/bltdf7f6fb23c8869ba?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "تعرف على جدول مباريات دوري السعودي الدرجة الأولى موسم 2026-2027، والقنوات الناقلة...",
+      "body": "تعرف على جدول مباريات دوري السعودي الدرجة الأولى موسم 2026-2027، والقنوات الناقلة... يتابع عشاق الكرة العربية بطولة دوري الدرجة الأولى السعودي لموسم 2026-2027 والتي انطلقت يوم الجمعة 21 أغسطس 2026، وحتى مايو 2027. فاز نادي أبها بالدوري الموسم الماضي، وصعد لدوري روشن رفقة الفيصلي، والدرعية، فيما هبط ضمك، والأخدود، والنجمة من دوري روشن. وفي السنوات الماضية شهدنا تنافسًا كبيرًا في دوري الدرجة الأولى، ومن المتوقع أن يستمر الصراع والتنافس، في موسم 2026-2027. وفي التقرير التالي، نتعرف معًا على جدول مباريات وترتيب دوري الدرجة الأولى السعودي 2026-2027 والقنوات الناقلة.",
+      "image": null,
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "f197ff0631489ce4",
+      "title": "جدول مباريات الدوري الإيطالي 2026-2027.. القنوات الناقلة والترتيب",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%8A%D8%B7%D8%A7%D9%84%D9%8A-2026-2027-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8/blt843f0442b12aad88?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "تعرف على جدول مباريات الدوري الإيطالي 2026-2027.. القنوات الناقلة والترتيب",
+      "body": "تعرف على جدول مباريات الدوري الإيطالي 2026-2027.. القنوات الناقلة والترتيب نجح إنتر في حصد لقب الدوري الإيطالي 2025-2026 للمرة الـ 21 في تاريخه. ونجحت كتيبة المدرب كريستيان كيفو في مواصلة التفوق المحلي، بينما تسعى أندية نابولي وميلان وروما ويوفنتوس للمنافسة بقوة في الموسم الجديد نستمر الإثارة لموسم جديد مع طموح الفرق الكبرى في الوصول إلى لقب الدوري الكالتشيو مجددًا. ونستعرض لكم في هذه السطور جدول مباريات الدوري الإيطالي 2026-2027، والقنوات الناقلة للمسابقة وترتيب الفرق، وكل ما تريد معرفته. جدول ترتيب الدوري الإيطالي 2026-2027 متى يبدأ وينتهي الدوري الإيطالي 2026-2027؟ انطلقت مباريات الدوري الإيطالي لموسم 2026-2027 يوم السبت 22 أغسطس 2026 على أن ينتهي يوم الأحد 30 مايو 2027. ما القنوات الناقلة لمباريات الدوري الإيطالي 2026-2027 وكيف تشاهدها عبر الإنترنت؟ تمتلك منصة stc tv بحقوق بث مباريات الدوري الإيطالي في المملكة العربية السعودية. الدوري الإيطالي مجانًا على&nbsp;stc tv&nbsp;لعملاء باقات بيتي فايبر ومفوتر 4 وماكس وبرو 4 و5 شاهد الدوري الإيطالي عبر stc tv اشترك الآن! جدول مباريات الدوري الإيطالي 2026-2027 - الجولة الرابعة عشرة المباراة الموعد النتيجة القنوات الناقلة الملعب بولونيا - روما الجمعة 4 ديسمبر 2026 22:45 السعودية، 23:45 الإمارات 0-1 stc tv ريناتو دال آرا مونزا - كومو السب…",
+      "image": null,
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "b1ec2c2c50361945",
+      "title": "جدول مباريات الدوري الإسباني 2026-2027.. القنوات الناقلة والترتيب",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-2026-2027-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8/bltfb245490d12b5ecc?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "تعرف على جدول مباريات الدوري الإسباني 2026-2027.. القنوات الناقلة والترتيب",
+      "body": "تعرف على جدول مباريات الدوري الإسباني 2026-2027.. القنوات الناقلة والترتيب نجح برشلونة في حصد لقب الدوري الإسباني 2025-2026 للمرة الثانية على التوالي والتاسعة والعشرين في تاريخه. ونجحت كتيبة المدرب هانزي فليك في مواصلة تفوقها المحلي، بينما يسعى ريال مدريد بقيادة مدربه الكلاسيكي جوزيه مورينيو في العودة للمنافسة بقوة محليًا. نستمر الإثارة لموسم جديد مع طموح الفرق الكبرى في الوصول إلى لقب الدوري الإسباني مجددًا. ونستعرض لكم في هذه السطور جدول مباريات الدوري الإسباني 2026-2027، والقنوات الناقلة للمسابقة وترتيب الفرق، وكل ما تريد معرفته. جدول ترتيب الدوري الإسباني 2026-2027 متى يبدأ وينتهي الدوري الإسباني 2026-2027؟ انطلقت مباريات الدوري الإسباني لموسم 2026-2027 يوم السبت 15 أغسطس 2026 على أن ينتهي يوم الأحد 30 مايو 2027. متى موعد مباريات الكلاسيكو في الدوري الإسباني 2026-2027؟ تأكد خوض مباراة كلاسيكو الدور الأول يوم الأحد 25 أكتوبر 2026 على ملعب كامب نو في تمام العاشرة مساءً بتوقيت السعودية، الحادية عشر بتوقيت الإمارات. بينما مباراة الدور الثاني، فمن المقرر أن تكون يوم 8 مايو 2027 في سانتياجو برنابيو، لكن لم يتم تحديد توقيتها بعد. ما القنوات الناقلة لمباريات الدوري الإسباني 2026-2027 وكيف تشاهدها عبر الإنترنت؟ تنفرد شبكة قنوات بي إن سبورتس بحقوق بث مباريات الدوري الإسباني في منطقة الش…",
+      "image": null,
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "4c1cccfe891eff0e",
+      "title": "جدول مباريات ريال مدريد في الدوري الإسباني 2026-2027 .. والقنوات الناقلة",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-2026-2027-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/bltc820589b77fd8dea?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "كل ما تريد معرفته عن مباريات ريال مدريد في الدوري الإسباني 2026-2027 .. القنوات الناقلة، ترتيب الفريق، وكل التفاصيل ..",
+      "body": "كل ما تريد معرفته عن مباريات ريال مدريد في الدوري الإسباني 2026-2027 .. القنوات الناقلة، ترتيب الفريق، وكل التفاصيل .. يضع ريال مدريد نصب عينيه في الموسم الجديد 2026-2027، العودة للسيطرة على الكرة الإسبانية بعد موسمين مخيبين للآمال. في الموسم الماضي، خسر ريال مدريد اللقب لصالح برشلونة للعام الثاني على التوالي وخرج دون أي بطولة، وهو ما أسفر عن سلسلة من التغييرات الكبيرة. وفي الموسم الجديد، لن تتهاون جماهير ريال مدريد بشأن الفوز بلقب الليجا والتوسع نحو الفوز بعدة ألقاب مهمة، خصوصًا بعد التعاقد مع جوزيه مورينيو مدربًا وجلب صفقات جديدة. في السطور التالية، نرصد جدول مباريات ريال مدريد في الدوري الإسباني 2026-2027 والقنوات الناقلة وجدول ترتيب الفريق الملكي. ما القنوات الناقلة لمباريات ريال مدريد في الدوري الإسباني 2026-2027؟ ينقل الدوري الإسباني في الشرق الأوسط حصريًا على مجموعة قنوات بي إن سبورت القطرية، وعادةً ما تذاع المباريات على القناة الثالثة لها 'beIN SPORTS HD 3' ما لم يكن هناك تعارض. إلا أنّ أغلب مباريات ريال مدريد تكون معروضة إما على beIN SPORTS HD 1 أو beIN SPORTS HD 2 إن لم يكن هناك مباراة أكثر أهمية خاصة في الدوري الإنجليزي. كيف تشاهد البث المباشر لمباراة ريال مدريد في الدوري الإسباني 2026-2027 عبر الإنترنت؟ يمكن مشاهد البث المباشر لمباريات ريال مدريد في الدوري الإسباني 202…",
+      "image": null,
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "320d38b45ce0b5a6",
+      "title": "بعد تصريحه عن يامال وميسي وكريستيانو ومبابي.. رئيس أتلتيكو مدريد يرد بقوة على سيميوني",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D9%87-%D8%B9%D9%86-%D9%8A%D8%A7%D9%85%D8%A7%D9%84-%D9%88%D9%85%D9%8A%D8%B3%D9%8A-%D9%88%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D9%88%D9%85%D8%A8%D8%A7%D8%A8%D9%8A--%D8%B1%D9%8A%D9%94%D9%8A%D8%B3-%D8%A7%D9%94%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D8%B1%D8%AF-%D8%A8%D9%82%D9%88%D8%A9-%D8%B9%D9%84%D9%89-%D8%B3%D9%8A%D9%85%D9%8A%D9%88%D9%86%D9%8A/blt739076363e240ee2?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "رد إنريكي سيريزو، رئيس أتلتيكو مدريد، على تصريحات مدرب الفريق، دييجو سيميوني، التي أطلقها عقب خسارة فريقه أمام برشلونة، الأربعاء الماضي، بنتيجة 2/1 في الليجا.",
+      "body": "رد إنريكي سيريزو، رئيس أتلتيكو مدريد، على تصريحات مدرب الفريق، دييجو سيميوني، التي أطلقها عقب خسارة فريقه أمام برشلونة، الأربعاء الماضي، بنتيجة 2/1 في الليجا. &nbsp; وعقب اللقاء، اعترف دييجو سيميوني، بأفضلية برشلونة عقب خسارة الروخيبلانكوس بنتيجة (2-1)، معتبرا أن فريقه يفتقر إلى نجم قادر على صناعة الفارق بمفرده، على غرار ليونيل ميسي وكريستيانو رونالدو ولامين يامال وكيليان مبابي. وأشاد سيميوني بإمكانيات لامين يامال، قائلًا بابتسامة: \"كنت أتمنى أن يكون لدينا يامال لمدة 20 دقيقة، لكن هذا غير ممكن\". و ذكرت تقارير أن حديث سيميوني لم يلق، أي قبول داخل أروقة ملعب ميتروبوليتانو، مشيرة إلى أن رؤيته بشأن الفجوة التي لا تزال تفصل أتلتيكو مدريد عن الأندية الكبرى، أثارت غضب المسؤولين داخل الروخيبلانكوس، حيث تسود حالة استياء عميقة تجاه مدرب الفريق. ومع تزايد الجدل والانتقادات الموجهة للمدرب، خرج دييجو سيميوني، عن صمته مؤكدًا أنه لا يستطيع التحكم في الطريقة التي يفسر بها الآخرون كلماته أو النوايا التي ينسبونها إليه، لكنه شدد على أن هناك حدودًا لا ينبغي تجاوزها، خصوصًا عندما يصل الأمر إلى الإساءة لجماهير النادي أو للفريق. رئيس أتلتيكو مدريد يرد على سيميوني واليوم الأحد، ووفقا لصحيفة \" موندو ديبورتيفو \"، فإنه قبل المباراة ضد ريال بيتيس الليلة، حاول رئيس أتلتيكو مدريد، إنريكي سيريزو، وضع حد لهذا ال…",
+      "image": null,
+      "pubDate": "2026-12-06T22:52:23.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "6941688a3f4b586b",
+      "title": "Who stands between Northern Ireland and Euro 2028?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq8e0jl5r6ejo?at_medium=RSS&at_campaign=rss",
+      "summary": "The qualifying draw for Euro 2028 has been made in Belfast and Northern Ireland now know what stands between them and a place in the finals.",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-06T22:48:49.000Z",
+      "source": {
+        "name": "BBC Sport",
+        "homepage": "https://www.bbc.com/sport"
+      },
+      "lang": "en",
+      "category": "sports",
+      "region": "global"
+    },
+    {
+      "id": "2307108028af40eb",
+      "title": "فيديو: 11 هدفًا وجنون حتى الثانية الأخيرة: الزلزولي يلعب دور البطولة في ليلة ملحمية قلبت مدريد!",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-11-%D9%87%D8%AF%D9%81%D9%8B%D8%A7-%D9%88%D8%AC%D9%86%D9%88%D9%86-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%94%D8%AE%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D9%88%D9%84%D9%8A-%D9%8A%D9%84%D8%B9%D8%A8-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9-%D9%85%D9%84%D8%AD%D9%85%D9%8A%D8%A9-%D9%82%D9%84%D8%A8%D8%AA-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF/blt2a21dd4aa46032a6?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "قاد المغربي عبد الصمد الزلزولي فريق ريال بيتيس إلى انتصار ملحمي على أتلتيكو مدريد بنتيجة 6-5، بعدما سجل هدفين، أحدهما في الثواني الأخيرة، ليحرم أصحاب الأرض من حصد نقاط المباراة، رغم عودتهم المثيرة بعد التأخر بفارق هدفين.",
+      "body": "قاد المغربي عبد الصمد الزلزولي فريق ريال بيتيس إلى انتصار ملحمي على أتلتيكو مدريد بنتيجة 6-5، بعدما سجل هدفين، أحدهما في الثواني الأخيرة، ليحرم أصحاب الأرض من حصد نقاط المباراة، رغم عودتهم المثيرة بعد التأخر بفارق هدفين. بدأ أتلتيكو مدريد، المباراة التي جرت على ملعب الرياض واندا ميتروبوليتانو، ضمن المرحلة الخامسة عشرة، بقوة، وفرض أفضليته مبكرًا على ملعبه، إذ افتتح مارك بوبيل التسجيل في الدقيقة السادسة، بعدما حول ركلة ركنية نفذها لي كانج إن إلى الشباك، قبل أن يضاعف جوليانو سيميوني النتيجة في الدقيقة 31، مستغلًا تمريرة رأسية من جوناثان ديفيد داخل منطقة الجزاء. وقبل نهاية الشوط الأول، أعاد إيسكو ريال بيتيس إلى أجواء اللقاء بتسجيل هدف رائع من خارج منطقة الجزاء في الدقيقة 39. لكن ما حدث بعد الاستراحة منح الزلزولي فرصة لترك بصمته، بعدما احتاج إلى 17 ثانية فقط من بداية الشوط الثاني لإدراك التعادل، مستفيدًا من تمريرة متقنة لنيلسون ديوسا. ولم يتوقف زحف الفريق الأندلسي عند هذا الحد، إذ سجل كوتشو هيرنانديز الهدف الثالث في الدقيقة 51، ثم أضاف ديوسا الهدف الرابع بعد 4 دقائق، بتسديدة أرضية من مسافة بعيدة، ليجد أتلتيكو مدريد نفسه متأخرًا بنتيجة 4-2، بعدما كان متقدمًا بهدفين في الشوط الأول. لكن أصحاب الأرض رفضوا الاستسلام، ونجح أليكس باينا في تقليص الفارق بالدقيقة 64، قبل أن يدرك جوناثان ديفيد ال…",
+      "image": null,
+      "pubDate": "2026-12-06T22:45:22.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "75ffb97dcad3c94e",
+      "title": "ليلة متناقضة للعرب: تألق عبد المنعم وثنائي المغرب.. وجويري وبوداوي يخيبان الآمال",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D9%84%D8%A9-%D9%85%D8%AA%D9%86%D8%A7%D9%82%D8%B6%D8%A9-%D9%84%D9%84%D8%B9%D8%B1%D8%A8-%D8%AA%D8%A7%D9%94%D9%84%D9%82-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85-%D9%88%D8%AB%D9%86%D8%A7%D9%8A%D9%94%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8--%D9%88%D8%AC%D9%88%D9%8A%D8%B1%D9%8A-%D9%88%D8%A8%D9%88%D8%AF%D8%A7%D9%88%D9%8A-%D9%8A%D8%AE%D9%8A%D8%A8%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D9%93%D9%85%D8%A7%D9%84/blt7ef586e384cc8f13?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "لم تكن مواجهة أولمبيك مارسيليا ونيس مجرد مباراة عادية في سباق الدوري الفرنسي، بل تحولت إلى ليلة حبست الأنفاس حتى الثواني الأخيرة، بعدما امتزجت الإثارة الكروية بالتألق العربي، قبل أن يظهر الدنماركي بيير إيميل هويبيرج ليخطف الأضواء بتسديدة صاروخية قلبت موازين المواجهة وأهدت أصحاب الأرض انتصارًا ثمينً…",
+      "body": "لم تكن مواجهة أولمبيك مارسيليا ونيس مجرد مباراة عادية في سباق الدوري الفرنسي، بل تحولت إلى ليلة حبست الأنفاس حتى الثواني الأخيرة، بعدما امتزجت الإثارة الكروية بالتألق العربي، قبل أن يظهر الدنماركي بيير إيميل هويبيرج ليخطف الأضواء بتسديدة صاروخية قلبت موازين المواجهة وأهدت أصحاب الأرض انتصارًا ثمينًا. وفي الوقت الذي بدا فيه التعادل السلبي نتيجة حتمية للمباراة، كان للاعب الوسط الدنماركي رأي آخر، بعدما أطلق رصاصة الرحمة في شباك نيس، ليمنح مارسيليا ثلاث نقاط ثمينة ويقوده إلى وصافة جدول ترتيب المسابقة. انتظر أولمبيك مارسيليا حتى الدقيقة 90+4 لحسم مواجهته أمام ضيفه نيس، بعدما أطلق هويبيرج تسديدة صاروخية من مسافة تقارب 30 مترًا، استقرت في الزاوية العليا للمرمى، معلنة انتصارًا قاتلًا لأصحاب الأرض بهدف دون رد. ولم يكن هدف اللاعب الدنماركي مجرد لقطة حاسمة، بل جاء تتويجًا لمجهود كبير قدمه على مدار اللقاء، بعدما لعب دورًا محوريًا في السيطرة على منطقة وسط الملعب، والحد من قدرة نيس على الاستحواذ وبناء الهجمات. وبهذا الفوز، رفع مارسيليا رصيده إلى 24 نقطة، ليقفز إلى المركز الثاني في جدول الترتيب، خلف باريس سان جيرمان المتصدر برصيد 32 نقطة، بينما تجمد رصيد نيس عند 20 نقطة في المركز الثامن. حضور عربي لافت.. وعبد المنعم بين الأفضل شهدت المواجهة مشاركة عربية واسعة في صفوف الفريقين، حيث ظهر المصري محم…",
+      "image": null,
+      "pubDate": "2026-12-06T22:37:42.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "aac3647ce3d78335",
+      "title": "مبابي في مرمى الانتقادات.. ماذا فعل خلال مراجعة طرد تشواميني؟",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%A8%D9%8A-%D9%81%D9%8A-%D9%85%D8%B1%D9%85%D9%89-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA--%D9%85%D8%A7%D8%B0%D8%A7-%D9%81%D8%B9%D9%84-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%B7%D8%B1%D8%AF-%D8%AA%D8%B4%D9%88%D8%A7%D9%85%D9%8A%D9%86%D9%8A/blt166f4c38e991686b?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "تعرض كيليان مبابي، نجم ريال مدريد، لانتقادات حادة بسبب تصرفه على مقاعد البدلاء خلال مواجهة أتلتيك بلباو، التي انتهت بالتعادل 1-1 ضمن منافسات الجولة الخامسة عشرة من الدوري الإسباني، بعدما أبدى المعلق الإسباني أنطونيو روميرو استياءه من طريقة تعامل اللاعب الفرنسي مع أحداث المباراة، معتبرًا أن سلوكه لا…",
+      "body": "تعرض كيليان مبابي، نجم ريال مدريد، لانتقادات حادة بسبب تصرفه على مقاعد البدلاء خلال مواجهة أتلتيك بلباو، التي انتهت بالتعادل 1-1 ضمن منافسات الجولة الخامسة عشرة من الدوري الإسباني، بعدما أبدى المعلق الإسباني أنطونيو روميرو استياءه من طريقة تعامل اللاعب الفرنسي مع أحداث المباراة، معتبرًا أن سلوكه لا يتناسب مع مكانته داخل الفريق الملكي. وشهدت المواجهة أحداثًا متوترة في ملعب سان ماميس، بعدما تعرض أوريلين تشواميني لاعب وسط ريال مدريد للطرد في الدقيقة 33، قبل أن يتلقى سامي خضيرة، مساعد المدرب جوزيه مورينيو، بطاقة حمراء أخرى عقب احتجاجات الجهاز الفني على قرار الحكم، ليجد الفريق نفسه في موقف صعب خلال مواجهة داخل أحد أصعب ملاعب الدوري الإسباني. وجاءت انتقادات روميرو لمبابي خلال الفترة التي كان فيها الحكم يراجع عبر تقنية الفيديو لقطة تدخل تشواميني، لتحديد ما إذا كانت تستوجب إشهار البطاقة الحمراء، حيث كان النجم الفرنسي يجلس على مقاعد البدلاء، وظهر وفقًا لوصف المعلق في حالة من عدم الاكتراث بما يحدث داخل الملعب، بينما كان فريقه يواجه موقفًا بالغ الحساسية، حسبما ذكرت إذاعة \" كادينا سير \". وقال روميرو تعليقًا على تصرف مبابي: \"سأقول لكم هذا لأنني رأيته للتو، فريقك متعادل سلبيًا، ولقب الدوري الإسباني على المحك، وأنت في ملعب سان ماميس، على مقاعد البدلاء، وقد طُرد أحد اللاعبين، وأنت تمزح مع زميل لك…",
+      "image": null,
+      "pubDate": "2026-12-06T22:35:35.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "76e8513dc101872f",
+      "title": "بعد اتهامه الحكم بمجاملة رونالدو.. اعتذار مفاجئ يقلب الموقف تجاه النصر!",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%B9%D8%AF-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D9%87-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%A8%D9%85%D8%AC%D8%A7%D9%85%D9%84%D8%A9-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88--%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1-%D9%85%D9%81%D8%A7%D8%AC%D9%8A%D9%94-%D9%8A%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D9%82%D9%81-%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D9%86%D8%B5%D8%B1/blt7955b477958ccad8?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "تراجع الإعلامي عدنان جستنيه عن اتهاماته للحكم الأوروغواياني غوستافو تيخيرا بمجاملة كريستيانو رونالدو، على خلفية الجدل التحكيمي الذي صاحب مواجهة النصر والقادسية في الجولة الـ14 من دوري روشن السعودي، مقدمًا اعتذارًا علنيًا للنجم البرتغالي والحكم وإدارة النادي وجماهيره.",
+      "body": "تراجع الإعلامي عدنان جستنيه عن اتهاماته للحكم الأوروغواياني غوستافو تيخيرا بمجاملة كريستيانو رونالدو، على خلفية الجدل التحكيمي الذي صاحب مواجهة النصر والقادسية في الجولة الـ14 من دوري روشن السعودي، مقدمًا اعتذارًا علنيًا للنجم البرتغالي والحكم وإدارة النادي وجماهيره. وخلال ظهوره في برنامج «روتانا سبورت مع وليد»، الأحد، عاد جستنيه إلى اللقطة التي أثارت الجدل عقب المباراة، موضحًا أنه راجعها أكثر من مرة، ليكتشف أنه تسرع في إطلاق اتهاماته، بعدما اعتمد في قراءته للمشهد على انطباع بصري لم يكن كافيًا لإثبات وجود علاقة شخصية بين رونالدو والحكم. وقال جستنيه خلال البرنامج: \"أقدم اعتذاري إلى نفسي أولًا، قبل أن أقدمه إلى الحكم، وكريستيانو رونالدو، وإدارة النصر وجمهوره؛ لأنني بعد مراجعتي للقطة أعتقد أنني أخطأت وأعترف بذلك. نحن لسنا ملائكة ومعرضون للخطأ، وليس عيبًا أن تعتذر\". وأضاف أن طريقة تفاعل رونالدو مع الحكم خلال المباراة دفعته إلى تكوين انطباع معين، لكنه بعد إعادة مشاهدة اللقطة لم يجد ما يدعم حديثه عن وجود علاقة شخصية بين الطرفين، مؤكدًا أنه لم يكن يقصد التشكيك في ذمم الحكم أو اللاعب أو الإساءة إلى النصر. وكان جستنيه قد أشعل جدلًا واسعًا عقب مباراة النصر والقادسية، بعدما أطلق تصريحًا مثيرًا قال فيه: \"أنا متأكد أن حكم المباراة صديق لكريستيانو رونالدو\"، رابطًا ذلك بعدم احتساب ركلة جزاء لمصل…",
+      "image": null,
+      "pubDate": "2026-12-06T22:21:02.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "73f6e113936c6b5c",
+      "title": "5 cool apps you should try out on your iPhone Duo",
+      "link": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+      "summary": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
+      "body": "Apple&#39;s first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
+      "image": "https://www.engadget.com/img/gallery/5-cool-apps-you-should-try-out-on-your-iphone-duo/l-intro-1796234683.jpg",
+      "pubDate": "2026-12-06T22:15:00.000Z",
+      "source": {
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
+      },
+      "lang": "en",
+      "category": "technology",
+      "region": "global"
+    },
+    {
+      "id": "7bb1bf6c043d4450",
+      "title": "رغم دعم الكاف لإنفانتينو.. فيليب ديالو يستعين بأسطورة أفريقية شهيرة لقلب موازين الانتخابات",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%BA%D9%85-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%83%D8%A7%D9%81-%D9%84%D8%A7%D9%95%D9%86%D9%81%D8%A7%D9%86%D8%AA%D9%8A%D9%86%D9%88--%D9%81%D9%8A%D9%84%D9%8A%D8%A8-%D8%AF%D9%8A%D8%A7%D9%84%D9%88-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D9%86-%D8%A8%D8%A7%D9%94%D8%B3%D8%B7%D9%88%D8%B1%D8%A9-%D8%A7%D9%94%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-%D8%B4%D9%87%D9%8A%D8%B1%D8%A9-%D9%84%D9%82%D9%84%D8%A8-%D9%85%D9%88%D8%A7%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA/blt649d076fde089962?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "استعان فيليب ديالو، رئيس الاتحاد الفرنسي لكرة القدم، بأسطورة أفريقية شهيرة، في حملته لرئاسة الفيفا، في الانتخابات التي ستجرى في مارس المقبل بالمغرب.",
+      "body": "استعان فيليب ديالو، رئيس الاتحاد الفرنسي لكرة القدم، بأسطورة أفريقية شهيرة، في حملته لرئاسة الفيفا، في الانتخابات التي ستجرى في مارس المقبل بالمغرب. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; وكان رئيس الكاف باتريس موتسيبي، قد أعلن مؤخرا وقوف الاتحادات الأفريقية الـ54 موحدة خلف ترشح جياني إنفانتينو لولاية جديدة. لكن يبدو أن ديالو، لم يستسلم ويريد الحصول على أصوات من قارة أفريقيا، على أمل إنهاء تواجد إنفانتينو في الاتحاد الدولي. وقال موقع \" فوت ميركاتو \" إن حملة فيليب ديالو، رئيس الاتحاد الفرنسي لكرة القدم، تتخذ شكلها النهائي. فقد أعلن أن كيني جان ماري، وهو مسؤول فرنسي سابق في الاتحاد الدولي لكرة القدم (فيفا)، سيرأس فريقه الانتخابي. ويتمتع الفرنسي، المدير السابق لقسم الاتحادات الأعضاء ورئيس مكتب الفيفا في باريس حتى سبتمبر 2024، بشبكة علاقات واسعة داخل الهيئات الإدارية لكرة القدم العالمية، ويعرف العديد من الممثلين الـ 211 المؤهلين للتصويت في المؤتمر الانتخابي المقرر عقده في 18 مارس في الرباط، بالمغرب. لكن كيني جان ماري لن يكون الشخصية الكروية المعروفة الوحيدة التي تدعم فيليب ديالو في هذه الحملة. سينضم اللاعبان الدوليان السابقان ميكائيل سيلفستر والحاج ضيوف إلى فريق حملته الانتخابية. &nbsp;سيلفستر، مدافع مانشستر يونايتد والمنتخب الفرنسي السابق ، وض…",
+      "image": null,
+      "pubDate": "2026-12-06T22:08:32.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "5e71ccf996d1bf1f",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-06T22:06:07.000Z",
+      "source": {
+        "name": "BBC Sport",
+        "homepage": "https://www.bbc.com/sport"
+      },
+      "lang": "en",
+      "category": "sports",
+      "region": "global"
+    },
+    {
+      "id": "5dda29a4fc4b5b03",
+      "title": "نجم مارسيليا يُسقط زملاء محمد عبد المنعم بهدف \"قاتل مثير للجدل\" وسط فضيحة عنصرية",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%86%D8%AC%D9%85-%D9%85%D8%A7%D8%B1%D8%B3%D9%8A%D9%84%D9%8A%D8%A7-%D9%8A%D9%8F%D8%B3%D9%82%D8%B7-%D8%B2%D9%85%D9%84%D8%A7%D8%A1-%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85-%D8%A8%D9%87%D8%AF%D9%81-%D9%82%D8%A7%D8%AA%D9%84-%D9%85%D8%AB%D9%8A%D8%B1-%D9%84%D9%84%D8%AC%D8%AF%D9%84-%D9%88%D8%B3%D8%B7-%D9%81%D8%B6%D9%8A%D8%AD%D8%A9-%D8%B9%D9%86%D8%B5%D8%B1%D9%8A%D8%A9/blt4572aac0fd1c7ad0?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "لم تكن مواجهة أولمبيك مارسيليا ونيس مجرد صدام كروي لحسم نقاط الجولة الثالثة عشرة من الدوري الفرنسي، بل تحولت إلى ليلة استثنائية امتزجت فيها الإثارة حتى الثواني الأخيرة، بالحضور العربي اللافت، والاحتجاجات الجماهيرية، وواقعة عنصرية فجرت أجواء الغضب داخل ملعب \"فيلودروم\".",
+      "body": "لم تكن مواجهة أولمبيك مارسيليا ونيس مجرد صدام كروي لحسم نقاط الجولة الثالثة عشرة من الدوري الفرنسي، بل تحولت إلى ليلة استثنائية امتزجت فيها الإثارة حتى الثواني الأخيرة، بالحضور العربي اللافت، والاحتجاجات الجماهيرية، وواقعة عنصرية فجرت أجواء الغضب داخل ملعب \"فيلودروم\". وبينما كانت المباراة تتجه نحو التعادل السلبي، خطف الدنماركي بيير إيميل هويبيرج الأضواء بتسديدة صاروخية في الوقت القاتل، منحت مارسيليا انتصارًا ثمينًا وارتقت به إلى وصافة الترتيب، لكن الاحتفالات لم تحجب الأحداث الساخنة التي صاحبت المواجهة، سواء داخل الملعب أو في المدرجات. وانتظر أولمبيك مارسيليا حتى الدقيقة 90+4 لانتزاع فوز مثير على حساب ضيفه نيس بهدف دون رد، بعدما أطلق هويبيرج تسديدة استثنائية من مسافة تقارب 30 مترًا، استقرت في الزاوية العليا للمرمى، لتشعل مدرجات فيلودروم. وأثار الهدف اعتراضات واسعة من لاعبي نيس ، بعدما توقف حارس مرماهم ديوف عن اللعب للاطمئنان على زميله هشام بوداوي، الذي سقط أرضًا عقب احتكاك مع بايكساو لاعب مارسيليا. ولم يكن ديوف في موقعه داخل المرمى لحظة تسديد الكرة، بعدما انشغل بالاطمئنان على زميله، لكن الحكم لم يوقف اللعب واحتسب الهدف، مؤكدًا صحته رغم احتجاجات لاعبي نيس. وحصل هويبيرج على بطاقة صفراء بعدما خلع قميصه احتفالًا بالهدف، الذي منح فريقه ثلاث نقاط بالغة الأهمية في سباق المنافسة على المراك…",
+      "image": null,
+      "pubDate": "2026-12-06T22:01:34.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "a568e2b1727998f1",
+      "title": "This Pixel Camera feature will make sure you look your best in every photo",
+      "link": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
+      "summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
+      "body": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google&#39;s Pixel phones have a clever AI-powered solution.",
+      "image": "https://www.engadget.com/img/gallery/this-pixel-camera-feature-will-make-sure-you-look-your-best-in-every-photo/l-intro-1796273255.jpg",
+      "pubDate": "2026-12-06T22:00:00.000Z",
+      "source": {
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
+      },
+      "lang": "en",
+      "category": "technology",
+      "region": "global"
+    },
+    {
+      "id": "a5d6111820b2338a",
+      "title": "'It takes time' - Woods reflects after finishing last on return",
+      "link": "https://www.bbc.co.uk/sport/golf/articles/c6zjrw31nprgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Tiger Woods says he will need to be patient after finishing in last place at the Hero World Challenge on his return to competitive golf.",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-06T21:53:21.000Z",
+      "source": {
+        "name": "BBC Sport",
+        "homepage": "https://www.bbc.com/sport"
+      },
+      "lang": "en",
+      "category": "sports",
+      "region": "global"
+    },
+    {
+      "id": "e0d252c6c496da5b",
+      "title": "\"لا مكان لمزيد من الحمقى\".. الجماهير تفتح النار على نجم ريال مدريد",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D8%A7-%D9%85%D9%83%D8%A7%D9%86-%D9%84%D9%85%D8%B2%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%85%D9%82%D9%89--%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%86%D8%AC%D9%85-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF/bltfb1ce8686eb4b01a?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "بات المدافع الإسباني دين هويسن في مرمى انتقادات جماهير ريال مدريد، بعدما أثار منشور له عبر مواقع التواصل الاجتماعي ردود فعل غاضبة، عقب التعادل أمام أتلتيك بيلباو على ملعب سان ماميس، وهي النتيجة التي أبقت الفريق الملكي متأخرًا بفارق ثماني نقاط عن برشلونة.",
+      "body": "بات المدافع الإسباني دين هويسن في مرمى انتقادات جماهير ريال مدريد، بعدما أثار منشور له عبر مواقع التواصل الاجتماعي ردود فعل غاضبة، عقب التعادل أمام أتلتيك بيلباو على ملعب سان ماميس، وهي النتيجة التي أبقت الفريق الملكي متأخرًا بفارق ثماني نقاط عن برشلونة. وجاءت الانتقادات بعدما نشر هويسن، رسالة احتفل فيها بهدفه خلال المباراة، في وقت كان فيه مشجعو ريال مدريد ينتظرون رد فعل مختلفًا من اللاعبين، خاصة بعد فقدان نقطتين جديدتين في سباق المنافسة على لقب الدوري الإسباني. ولم يمر المنشور بهدوء، إذ تجاوز عدد التعليقات عليه ألف تعليق خلال 4 ساعات فقط من نشره، واتخذت غالبيتها طابعًا سلبيًا، اعتراضًا على احتفال المدافع بهدفه في أعقاب تعثر الفريق. ووجّه بعض المشجعين، انتقادات حادة إلى هويسن، إذ كتب أحد المستخدمين: “يا إلهي، لا مكان لمزيد من الحمقى في هذا النادي”، فيما علّق آخر: “جميعهم أنصاف أذكياء، لا يكترثون بالفريق على الإطلاق”. Feliz por ayudar al equipo con mi gol. Queríamos los tres puntos, pero seguimos adelante. 🤍 #DH4 @realmadrid pic.twitter.com/yXyVtlUwqK — Dean Huijsen (@DHuijsen) December 6, 2026 وكان هويسن يسعى للاحتفال بهدفه، خاصة أنه لم يسجل كثيرًا منذ انضمامه إلى ريال مدريد، لكن توقيت المنشور عرّضه لانتقادات من جانب مشجعين اعتبروا أن نتيجة المباراة وموقف الفريق في جدول الترتيب ك…",
+      "image": null,
+      "pubDate": "2026-12-06T21:52:20.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "c71d345e8b8b9213",
+      "title": "فيديو: في الوقت القاتل.. ضربة مقصية تمنح ميلان انتصارًا ثمينًا في سباق الكالتشيو",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D9%82%D8%A7%D8%AA%D9%84--%D8%B6%D8%B1%D8%A8%D8%A9-%D9%85%D9%82%D8%B5%D9%8A%D8%A9-%D8%AA%D9%85%D9%86%D8%AD-%D9%85%D9%8A%D9%84%D8%A7%D9%86-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D9%8B%D8%A7-%D8%AB%D9%85%D9%8A%D9%86%D9%8B%D8%A7-%D9%81%D9%8A-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D9%83%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%88/blt41dd64af755e3b8d?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "حقق ميلان فوزًا ثمينًا على حساب ضيفه بارما (1-0)، مساء الأحد، على ملعب سان سيرو، ضمن منافسات الجولة الرابعة عشرة من الدوري الإيطالي، بعدما انتظر الروسونيري حتى الدقائق الأخيرة لحسم المواجهة، بفضل هدف خيالي سجله أردون جاشاري بضربة مقصية رائعة.",
+      "body": "حقق ميلان فوزًا ثمينًا على حساب ضيفه بارما (1-0)، مساء الأحد، على ملعب سان سيرو، ضمن منافسات الجولة الرابعة عشرة من الدوري الإيطالي، بعدما انتظر الروسونيري حتى الدقائق الأخيرة لحسم المواجهة، بفضل هدف خيالي سجله أردون جاشاري بضربة مقصية رائعة. جاء الانتصار ليمنح ميلان ثلاث نقاط بالغة الأهمية في سباق المنافسة على صدارة الكالتشيو، بعدما كان الفريق مهددًا بإهدار فرصة ثمينة في ظل تعادله السلبي في أغلب فترات اللقاء، قبل أن يظهر جاشاري في الدقيقة 83 ويمنح أصحاب الأرض هدف الفوز. هدف عالمي يفك شفرة اللقاء ✨ ياشاري يسجل هدف التقدم لميلان بمقصية رائعة ⚽ #ميلان_بارما | #الدوري_الإيطالي 🇮🇹 pic.twitter.com/xMXixqPHch — ADSportsTV (@ADSportsTV) December 6, 2026 ودخل ميلان المباراة بحثًا عن مواصلة نتائجه الإيجابية في الدوري الإيطالي، بعدما نجح في تحقيق سلسلة من الانتصارات خلال الجولات الماضية، وكان يدرك أن الفوز على بارما سيمنحه فرصة مهمة لاستغلال تعثر منافسيه المباشرين. واكتسبت المواجهة أهمية مضاعفة بعدما شهدت الجولة تعثر روما وإنتر، إلى جانب تعادل لاتسيو أمام أتالانتا بهدفين لكل فريق، وهو ما وضع ميلان أمام فرصة ذهبية لتحقيق قفزة في سباق الصدارة، وتقليص الفارق مع المتصدر إلى ثلاث نقاط. وفرض ميلان حضوره الهجومي خلال المباراة، وحاول الوصول إلى مرمى بارما عبر أكثر من محاولة، مستفيدًا من الاستحواذ…",
+      "image": null,
+      "pubDate": "2026-12-06T21:48:18.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "33e9dd5acf69c1f2",
+      "title": "وسط مراقبة أوروبية.. النصر السعودي يُجهز \"رونالدو الصغير\"!",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B3%D8%B7-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9-%D8%A7%D9%94%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D9%8F%D8%AC%D9%87%D8%B2-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1/blt6e901f21421d165e?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "لا يقتصر مستقبل كريستيانو جونيور، نجل النجم البرتغالي كريستيانو رونالدو، على التطور داخل أكاديمية النصر، بعدما ارتبط اسمه باهتمام أندية أوروبية كبرى تراقب خطواته، من بينها ريال مدريد، في ظل التوقعات المحيطة بمسيرته وإمكانية انتقاله إلى أحد أندية القارة العجوز خلال السنوات المقبلة.",
+      "body": "لا يقتصر مستقبل كريستيانو جونيور، نجل النجم البرتغالي كريستيانو رونالدو، على التطور داخل أكاديمية النصر، بعدما ارتبط اسمه باهتمام أندية أوروبية كبرى تراقب خطواته، من بينها ريال مدريد، في ظل التوقعات المحيطة بمسيرته وإمكانية انتقاله إلى أحد أندية القارة العجوز خلال السنوات المقبلة. وفي الوقت الذي يواصل فيه اللاعب البالغ من العمر 16 عامًا مشواره مع الفئات السنية في النصر، بدأت إدارة النادي والجهاز الفني التحرك لتجهيزه بصورة تدريجية، ومنحه فرصة الاحتكاك بالفريق الأول، في خطوة قد تمثل محطة مهمة في مسيرته الكروية. ناقش الموضوعات والأخبار بشكل أعمق في منتديات كووورة وشارك كريستيانو جونيور في تدريبات الفريق الأول للنصر مرتين، بعدما استدعاه المدرب الأسترالي آنج بوستيكوجلو، ليخوض المران إلى جوار والده وبقية نجوم الفريق، وسط توجه لمنحه فرصة التعرف على أجواء المحترفين واكتساب الخبرات دون التعجل في تصعيده للمباريات الرسمية. خطة النصر لتجهيز نجل رونالدو ويأتي تكرار ظهور اللاعب في تدريبات الكبار ضمن خطة تدريجية تهدف إلى تطويره وإعداده للمرحلة المقبلة، على غرار عدد من المواهب الشابة التي حصلت على فرص مع الفريق الأول، مثل راكان الغامدي وعواد أمان. ولا يزال كريستيانو جونيور يمثل فريق النصر تحت 17 عامًا، كما يتدرب مع فريق تحت 18 عامًا، بعدما انضم إلى قطاع الفئات السنية بالنادي قبل نحو ثلاثة أعوام. …",
+      "image": null,
+      "pubDate": "2026-12-06T21:46:58.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "2c2f0bb3a2ecb249",
+      "title": "4 ways to test your PC's power supply and find out if it's failing",
+      "link": "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
+      "summary": "You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful.",
+      "body": "You can&#39;t always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful.",
+      "image": "https://www.engadget.com/img/gallery/4-ways-to-test-your-pcs-power-supply-and-find-out-if-its-failing/l-intro-1796270378.jpg",
+      "pubDate": "2026-12-06T21:45:00.000Z",
+      "source": {
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
+      },
+      "lang": "en",
+      "category": "technology",
+      "region": "global"
+    },
+    {
+      "id": "cdf1c78d2e50ffaf",
+      "title": "Kroupi on Arsenal's radar - Monday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal have Eli Junior Kroupi and Antonio Nusa on their radar, Bayern Munich are leading the race for Phil Foden, Chelsea want to keep hold of Estevao, plus more.",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-06T21:38:23.000Z",
+      "source": {
+        "name": "BBC Sport",
+        "homepage": "https://www.bbc.com/sport"
+      },
+      "lang": "en",
+      "category": "sports",
+      "region": "global"
+    },
+    {
+      "id": "b643039d41b9ba74",
+      "title": "تصريحات عنصرية وأمرٌ مُشين.. جماهير مارسيليا تفتح النار على يويفا!",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D8%B9%D9%86%D8%B5%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%94%D9%85%D8%B1%D9%8C-%D9%85%D9%8F%D8%B4%D9%8A%D9%86--%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D9%85%D8%A7%D8%B1%D8%B3%D9%8A%D9%84%D9%8A%D8%A7-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%8A%D9%88%D9%8A%D9%81%D8%A7/bltb810d5d6bec281f6?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "تحولت مدرجات ملعب \"فيلودروم\" إلى ساحة احتجاج غاضبة، قبل المواجهة المرتقبة بين أولمبيك مارسيليا ونيس، مساء الأحد، ضمن منافسات الجولة الثالثة عشرة من الدوري الفرنسي، بعدما جددت جماهير الفريق الجنوبي هجومها على الاتحاد الأوروبي لكرة القدم (يويفا)، احتجاجًا على العقوبات المفروضة على ناديها، في تطور زاد…",
+      "body": "تحولت مدرجات ملعب \"فيلودروم\" إلى ساحة احتجاج غاضبة، قبل المواجهة المرتقبة بين أولمبيك مارسيليا ونيس، مساء الأحد، ضمن منافسات الجولة الثالثة عشرة من الدوري الفرنسي، بعدما جددت جماهير الفريق الجنوبي هجومها على الاتحاد الأوروبي لكرة القدم (يويفا)، احتجاجًا على العقوبات المفروضة على ناديها، في تطور زاد من سخونة الأجواء المحيطة بالمباراة. ولم تقتصر الأحداث على الرسائل الاحتجاجية، إذ شهدت مدرجات الملعب واقعة عنصرية أثارت جدلًا واسعًا، بعدما وُجهت اتهامات لمسؤول في نادي نيس بالإدلاء بتصريحات مسيئة، لتتحول الأمسية إلى مشهد متناقض، تتصدر فيه مكافحة العنصرية واجهة الأحداث، بينما تطارد كرة القدم الفرنسية أزمة جديدة. ألتراس مارسيليا يهاجم يويفا واصلت مجموعة ألتراس مارسيليا (CU84) احتجاجاتها ضد الاتحاد الأوروبي لكرة القدم، ورفعت لافتة جديدة في مدرجات \"فيلودروم\"، وجهت من خلالها رسالة مباشرة إلى مسؤولي يويفا ، جاء فيها: \"يويفا، حملات ضخمة ضد العنصرية لا تُستخدم إلا لمعاقبة من يحاربها!\". وجاءت هذه الرسالة تعبيرًا عن غضب جماهير مارسيليا من القرار التأديبي الذي اتخذه الاتحاد الأوروبي بحق ناديها، على خلفية الأحداث التي شهدتها المواجهة أمام ليفسكي صوفيا. وكان يويفا قد قرر، في 30 نوفمبر الماضي، إقامة المباراة الأوروبية المقبلة لمارسيليا على ملعبه دون حضور جماهيري، والمقررة يوم 10 ديسمبر أمام سيلتا فيغ…",
+      "image": null,
+      "pubDate": "2026-12-06T21:34:18.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
+    {
+      "id": "7370301dd3ed9ecf",
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+      "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-06T21:31:26.000Z",
+      "source": {
+        "name": "BBC Sport",
+        "homepage": "https://www.bbc.com/sport"
+      },
+      "lang": "en",
+      "category": "sports",
+      "region": "global"
+    },
+    {
+      "id": "f5ef5822817d7457",
+      "title": "زيدان يكسر صمته بشأن فضائح المونديال: \"عندما تحدث المظالم يكون الأمر مزعجًا للغاية!\"",
+      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B2%D9%8A%D8%AF%D8%A7%D9%86-%D9%8A%D9%83%D8%B3%D8%B1-%D8%B5%D9%85%D8%AA%D9%87-%D8%A8%D8%B4%D8%A7%D9%94%D9%86-%D9%81%D8%B6%D8%A7%D9%8A%D9%94%D8%AD-%D8%A7%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84--%D8%B9%D9%86%D8%AF%D9%85%D8%A7-%D8%AA%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D9%85%D8%B8%D8%A7%D9%84%D9%85-%D9%8A%D9%83%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D9%94%D9%85%D8%B1-%D9%85%D8%B2%D8%B9%D8%AC%D9%8B%D8%A7-%D9%84%D9%84%D8%BA%D8%A7%D9%8A%D8%A9/blt9bd87d8317cce979?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
+      "summary": "اختار زين الدين زيدان، عدم الانشغال كثيرًا بقرعة تصفيات كأس الأمم الأوروبية 2028، مفضلًا توجيه اهتمامه للمواجهة المرتقبة أمام إسبانيا في دوري الأمم الأوروبية، لكنه لم يتجنب الحديث عن الجدل الذي أحاط بكأس العالم الأخيرة، مطلقًا تصريحات مقتضبة حملت انتقادًا واضحًا لبعض ما شهدته البطولة.",
+      "body": "اختار زين الدين زيدان، عدم الانشغال كثيرًا بقرعة تصفيات كأس الأمم الأوروبية 2028، مفضلًا توجيه اهتمامه للمواجهة المرتقبة أمام إسبانيا في دوري الأمم الأوروبية، لكنه لم يتجنب الحديث عن الجدل الذي أحاط بكأس العالم الأخيرة، مطلقًا تصريحات مقتضبة حملت انتقادًا واضحًا لبعض ما شهدته البطولة. وبحسب ما نقلته صحيفة “ ليكيب ” الفرنسية، تطرق زيدان في تصريحاته إلى عدد من الملفات، بداية من قرعة التصفيات الأوروبية، مرورًا بمواجهة إسبانيا، وصولًا إلى الجدل التحكيمي والتنظيمي الذي صاحب المونديال، في ظل اعتراضات على بعض القرارات والإجراءات التي شهدتها البطولة. وعن قرعة تصفيات يورو 2028، التي وضعت فرنسا أمام أحد مسارين محتملين، أوضح زيدان أن الأهم بالنسبة إليه هو البقاء في المجموعة الأولى، مشيرًا إلى أن نظام المنافسة يتيح وجود 4 منتخبات في المجموعة، وهو ما يفضله. وأوضح أن فرنسا ستواجه إما جمهورية التشيك، وبولندا، وجزر فارو، أو أيرلندا ومقدونيا الشمالية وأرمينيا، لكنه شدد على أن تركيزه الحالي ينصب بالكامل على مواجهة إسبانيا، مضيفًا: “نريد الفوز على إسبانيا والبقاء في المجموعة الأولى. هدفي هو إسبانيا، لا شيء آخر يشغل بالي”. ولم يُبدِ زيدان تحفظًا بشأن خوض مواجهة إسبانيا في الـ25 من مارس، رغم وصف الموعد بالمبكر نسبيًا، مؤكدًا أن اللعب أمام منتخب بحجم إسبانيا لا يتوقف على توقيت مثالي أو غير مناسب. وأشار…",
+      "image": null,
+      "pubDate": "2026-12-06T21:30:23.000Z",
+      "source": {
+        "name": "Kooora",
+        "homepage": "https://www.kooora.com/"
+      },
+      "lang": "ar",
+      "category": "sports",
+      "region": "mena"
+    },
     {
       "id": "db7efc97c8770308",
       "title": "جدول هدافي الدوري التركي 2026-2027 .. وترتيب محمد صلاح",
@@ -340,52 +932,20 @@
       "region": "mena"
     },
     {
-      "id": "fa1ed9e1f53fd324",
-      "title": "بلايلي يحطم رقم أبو تريكة التاريخي.. والترجي يحكم قبضته على الصدارة",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D9%84%D8%A7%D9%8A%D9%84%D9%8A-%D9%8A%D8%AD%D8%B7%D9%85-%D8%B1%D9%82%D9%85-%D8%A7%D9%94%D8%A8%D9%88-%D8%AA%D8%B1%D9%8A%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A--%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%AC%D9%8A-%D9%8A%D8%AD%D9%83%D9%85-%D9%82%D8%A8%D8%B6%D8%AA%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9/blt72a573e78b547f88?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "لم تكن مواجهة الترجي التونسي وأف سي نواذيبو الموريتاني مجرد محطة جديدة في مشوار دور المجموعات بدوري أبطال إفريقيا، بل تحولت إلى ليلة تاريخية للنجم الجزائري يوسف بلايلي، الذي نجح في كتابة اسمه منفردًا على عرش المساهمات التهديفية في البطولة القارية، متجاوزًا أسطورة الأهلي المصري محمد أبو تريكة، بالتز…",
-      "body": "لم تكن مواجهة الترجي التونسي وأف سي نواذيبو الموريتاني مجرد محطة جديدة في مشوار دور المجموعات بدوري أبطال إفريقيا، بل تحولت إلى ليلة تاريخية للنجم الجزائري يوسف بلايلي، الذي نجح في كتابة اسمه منفردًا على عرش المساهمات التهديفية في البطولة القارية، متجاوزًا أسطورة الأهلي المصري محمد أبو تريكة، بالتزامن مع انتصار ثمين لفريقه عزز به موقعه في صدارة المجموعة الأولى. وحقق الترجي فوزًا مستحقًا على مضيفه نواذيبو بنتيجة 3-1، في المباراة التي جمعتهما مساء الأحد على ملعب نواكشوط الأولمبي، ضمن منافسات الجولة الثانية من دور المجموعات، ليواصل الفريق التونسي انطلاقته القوية ويحصد العلامة الكاملة. ولم ينتظر الترجي كثيرًا لفرض أفضليته على أصحاب الأرض، إذ نجح في افتتاح التسجيل مبكرًا، وتحديدًا في الدقيقة 11، عن طريق لاعبه جيسوس كاستيلو، الذي استغل تمريرة زميله محمد بلحاج محمود داخل منطقة الجزاء، ليمنح فريقه التقدم. ⚽ خيسوس كاستيلو يفتتح التسجيل للترجي الرياضي بهدف في شباك نواذيبو الموريتاني #دوري_أبطال_إفريقيا pic.twitter.com/laqX2DQonI — beIN SPORTS (@beINSPORTS) December 6, 2026 وواصل الفريق التونسي ضغطه مستفيدًا من تفوقه في الشوط الأول، حتى جاءت الدقيقة 24 لتشهد الهدف الثاني، بعدما أطلق النجم الجزائري يوسف بلايلي تسديدة ناجحة في شباك نواذيبو، مستفيدًا من تمريرة رائعة قدمها له زميله عماد فرج. وبه…",
-      "image": null,
-      "pubDate": "2026-12-06T21:13:46.000Z",
+      "id": "bcbab2ee92871fa2",
+      "title": "How Google Maps uses AI to forecast traffic",
+      "link": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+      "summary": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.",
+      "body": "Google Maps&#39; ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm&#39;s AI smarts. Here&#39;s how it all comes together.",
+      "image": "https://www.engadget.com/img/gallery/how-google-maps-uses-ai-to-forecast-traffic/l-intro-1796280491.jpg",
+      "pubDate": "2026-12-06T21:15:00.000Z",
       "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
       },
-      "lang": "ar",
+      "lang": "en",
       "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "5122281a73f1c20e",
-      "title": "جدول مباريات طرابزون سبور في الدوري التركي 2026-2027 .. والقنوات الناقلة",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A-2026-2027-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/bltccb4844425019776?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "كل ما تريد معرفته عن جدول مباريات طرابزون سبور في الدوري التركي 2026-2027 .. والقنوات الناقلة",
-      "body": "كل ما تريد معرفته عن جدول مباريات طرابزون سبور في الدوري التركي 2026-2027 .. والقنوات الناقلة يدخل طرابزون سبور منافسات الدوري التركي 2026-2027، رافعًا شعار المنافسة على اللقب الذي بات التتويج به أمرًا ممكنًا بعد صفقات قوية للغاية يتصدرها الدولي المصري محمد صلاح. ومنذ انضمام الملك المصري إلى صفوف الفريق التركي ارتفعت مستويات المتابعة لأعلى مستوياتها سواء للنادي أو للدوري التركي بشكل عام. احتل طرابزون سبور المركز الثالث في النسخة الماضية من الدوري التركي، وعليه يطمح على الأقل في المنافسة على اللقب والوصول لدوري أبطال أوروبا. ونستعرض لكم، في هذا التقرير، جدول مباريات طرابزون سبور في الدوري التركي 2026-2027 والقنوات الناقلة وكل ما تريد معرفته. نظام الدوري التركي 2026-2027 عدد فرق الدوري التركي هو 18 فريقًا يتنافسون بشكل اعتيادي على دورين (ذهاب وإياب ويحصل صاحب أكبر عدد من النقاط على اللقب، يتأهل صاحب المركز الأول مباشرة إلى دوري أبطال أوروبا، بينما يخوض الوصيف الملحق التأهيلي، ويتأهل صاحبا المركزين الثالث والرابع إلى ملحق الدوري الأوروبي، ويهبط أصحاب المراكز الثلاثة الأخيرة إلى الدرجة الأدنى. متى يبدأ وينتهي الدوري التركي 2026-2027؟ الدوري البداية النهاية الدوري التركي الممتاز الجمعة 14 أغسطس 2026 الأحد 23 مايو 2027 ما القنوات الناقلة للدوري التركي 2026-2027؟ تمتلك شبكة \"بي إن سبورتس…",
-      "image": null,
-      "pubDate": "2026-12-06T21:12:00.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "6e7959718343430a",
-      "title": "جدول ترتيب هدافي الدوري الإنجليزي 2026-2027",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D9%87%D8%AF%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-2026-2027/blt07e11e4b0138bd9e?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "تعرف على هدافي الدوري الإنجليزي 2026-2027",
-      "body": "تعرف على هدافي الدوري الإنجليزي 2026-2027 حينما يتعلق الأمر بالدوري الإنجليزي، فكل مباراة تعد بالإثارة والجنون والحماسة والتقلبات المختلفة في النتائج والمستويات. آرسنال حقق الدوري الإنجليزي الممتاز الموسم الماضي بينما تصدر إرلينج هالاند الهدافين رغم عدم تحقيق مانشستر سيتي اللقب. ومع انطلاق موسم جديد، يتطلع الجمهور لمنافسة شرسة على لقب الهداف بنفس قدر شراسة البحث عن الألقاب للفرق. وفي الأسطر التالية من كووورة نتعرف سويًا على ترتيب هدافي الدوري الإنجليزي موسم 2026-2027. ترتيب هدافي الدوري الإنجليزي 2026-2027: هالاند يعزز الصدارة رغم تعثر مانشستر سيتي الترتيب اللاعب الفريق عدد الأهداف 1 إيرلينج هالاند مانشستر سيتي 12 2 دومينيك كالفيرت ليوين ليدز 8 3 ألكسندر إيزاك ليفربول 7 3 ثيرنو باري إيفرتون 7 5 إيفانيلسون بورنموث 6 5 نيكولاس جاكسون أستون فيلا 6 5 ماركوس تافيرنييه بورنموث 6 5 أولي ماكبيرني هال سيتي 6 5 هارفي بارنز نيوكاسل 6 10 جواو بيدرو تشيلسي 5 10 مورجان روجرز تشيلسي 5 10 ريان شرقي مانشستر سيتي 5 10 برونو فيرنانديز مانشستر يونايتد 5 14 باسكال جروس برايتون 4 14 بريان مبيومو مانشستر يونايتد 4 14 نواه أوكافور ليدز 4 14 كيفن شادي برينتفورد 4 14 كاي هافيرتز أرسنال 4 14 رودريجو مونيز فولهام 4 14 جاك رودوني كوفنتري سيتي 4 14 إيمانويل إيميجا تشيلسي 4 14 محمد بشير بلومي هال سيتي 4 14 أليس…",
-      "image": null,
-      "pubDate": "2026-12-06T21:09:00.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
+      "region": "global"
     },
     {
       "id": "c7eba944007cbf6a",
@@ -404,70 +964,6 @@
       "region": "global"
     },
     {
-      "id": "7941ca9ff682c455",
-      "title": "جدول مباريات الدوري الإنجليزي 2026-2027.. القنوات الناقلة والترتيب",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-2026-2027-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8/bltc94ca49a880fa4dd?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "تعرف على مباريات الدوري الإنجليزي 2026-2027..",
-      "body": "تعرف على مباريات الدوري الإنجليزي 2026-2027.. نجح آرسنال في حصد لقب الدوري الإنجليزي 2025-2026 للمرة الأولى منذ 2004 في تاريخه ليصل إلى اللقب رقم 14 في تاريخه. ونجحت كتيبة المدرب ميكيل أرتيتا في تعويض العديد من السنوات العجاف، سواء تلك التي لم يكن آرسنال منافسًا بها أو السنوات الأخيرة التي كان آرسنال يصل فيها دائمًا للمحطات الأخيرة قبل أن يفقد كل شيء. نستمر الإثارة لموسم جديد مع طموح الفرق الكبرى في الوصول إلى لقب الدوري الإنجليزي مجددًا. ونستعرض لكم في هذه السطور جدول مباريات الدوري الإنجليزي 2026-2027، والقنوات الناقلة للمسابقة وترتيب الفرق، وكل ما تريد معرفته. جدول ترتيب الدوري الإنجليزي 2026-2027 متى يبدأ وينتهي الدوري الإنجليزي 2026-2027؟ أعلنت رابطة الدوري الإنجليزي الممتاز موعد انطلاق موسم 2026-2027، والذي يكون يوم الجمعة 21 أغسطس 2026. كما تحدد موعد انتهاء الدوري الإنجليزي، إذ ستكون الجولة 38 (الأخيرة) يوم الأحد الموافق 30 مايو 2027. ما القنوات الناقلة لمباريات الدوري الإنجليزي 2026-2027 وكيف تشاهده عبر الإنترنت؟ تنفرد شبكة قنوات بي إن سبورتس بحقوق بث مباريات الدوري الإنجليزي الممتاز في منطقة الشرق الأوسط وشمال إفريقيا. كما يمكنكم متابعة المباريات على الإنترنت من خلال تطبيق TOD TV أو beIN Connect. احصل على إنترنت آمن وسريع مع Nord VPN اشترك الآن! جدول مباريات الدوري الإنجل…",
-      "image": null,
-      "pubDate": "2026-12-06T21:02:00.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "1a96977f3402aea3",
-      "title": "تفاصيل تقرير الحكم: إيقاف منتظر لتشواميني.. وسر طرد خضيرة وإنذار مورينيو",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81-%D9%85%D9%86%D8%AA%D8%B8%D8%B1-%D9%84%D8%AA%D8%B4%D9%88%D8%A7%D9%85%D9%8A%D9%86%D9%8A--%D9%88%D8%B3%D8%B1-%D8%B7%D8%B1%D8%AF-%D8%AE%D8%B6%D9%8A%D8%B1%D8%A9-%D9%88%D8%A7%D9%95%D9%86%D8%B0%D8%A7%D8%B1-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88/blt62a841e25af2a056?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "كشف تقرير صحفي، عن تفاصيل تقرير الحكم جارسيا فيردورا، الذي أدار مباراة أتلتيك بيلباو وضيفه ريال مدريد (1/1)، على ملعب سان ماميس، اليوم الأحد، في الليجا.",
-      "body": "كشف تقرير صحفي، عن تفاصيل تقرير الحكم جارسيا فيردورا، الذي أدار مباراة أتلتيك بيلباو وضيفه ريال مدريد (1/1)، على ملعب سان ماميس، اليوم الأحد، في الليجا. &nbsp; &nbsp; وشهدت المباراة جدلا تحكيميا فجر غضب ريال مدريد، الذي صعّد هجومه على منظومة التحكيم في الدوري الإسباني، بعدما أثار طرد أوريلين تشواميني أمام أتلتيك بيلباو موجة جديدة من الجدل، لم تقتصر على مدى صحة القرار، بل امتدت إلى مقارنته بحالات سابقة يرى النادي أنها لم تحظَ بالمعاملة نفسها، في مشهد أعاد إلى الواجهة اتهامات \"القطط الخفية\" التي سبق أن أثارت ضجة واسعة. ووفقا لصحيفة \" موندو ديبورتيفو \"، فقد صدر التقرير الرسمي من إعداد الحكم فيكتور جارسيا فيردورا لمباراة أتلتيك بيلباو وريال مدريد، والتي شهدت طرد تشواميني بالبطاقة الحمراء المباشرة في الشوط الأول. &nbsp;تحديدًا، تلقى البطاقة الحمراء في الدقيقة 30 لتدخله على جيرينابارينا، وهو قرار اتُخذ بعد مراجعة تقنية الفيديو المساعد (VAR) بناءً على إشارة من راؤول جونزاليس فرانسيس. &nbsp;ونتيجةً لطرد تشواميني، تلقى سامي خضيرة، أحد المدربين المساعدين ولاعب ريال مدريد السابق، بطاقة حمراء أيضًا. فيما يتعلق بالحادثة الأولى، ذكر تقرير الحكم أن تشواميني طُرد \"لإعاقته أحد الخصوم أثناء التنافس على الكرة، مستخدماً قوة مفرطة\". &nbsp;وبحسب التقرير، سيتم إيقاف اللاعب الفرنسي لمباراة واحدة فقط. ناق…",
-      "image": null,
-      "pubDate": "2026-12-06T21:01:04.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "332ee0f5d1024168",
-      "title": "جدول مباريات اليوم الإثنين 7 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%AB%D9%86%D9%8A%D9%86-7-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt651c694952cb58fb?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "تعرف على مباريات اليوم والقنوات الناقلة وجدول المعلقين",
-      "body": "تعرف على مباريات اليوم والقنوات الناقلة وجدول المعلقين يشهد اليوم جدول مباريات اليوم الإثنين 7 ديسمبر 2026&nbsp;إقامة مجموعة من المباريات الهامة مع عودة الفرق للعب جولة جديدة من الدوريات. وتستمر مباريات جولة جديدة في الدوري الإسباني والإيطالي، إضافة إلى مباريات جديدة في دوري الدرجة الأولى السعودي ودوري روشن ودوري أبطال آسيا للنخبة. وفي هذا التقرير، نستعرض معكم جدول مباريات اليوم الإثنين 7 ديسمبر 2026، إلى جانب القنوات الناقلة لهذه المواجهات المرتقبة. كيف تشاهد البث المباشر لمباريات اليوم الإثنين 7 ديسمبر 2026&nbsp;؟ يمكن مشاهدة مباريات الدوري الإسباني ودوري أبطال آسيا للنخبة عبر قنوات beIN SPORTS ، ولهواة البث المباشر، فإنّ تطبيق TOD TV هو الناقل الرسمي. ويمتلك تطبيق&nbsp; stc tv&nbsp; حقوق بث مباريات الدوري الإيطالي. كما يمكن مشاهدة مباريات دوري الدرجة الأولى السعودي ودوري روشن عبر قنوات&nbsp; ثمانية ، ولهواة البث المباشر، فإنّ&nbsp; تطبيق ثمانية &nbsp;هو الناقل الرسمي. وإن كنت ترغب في انترنت آمن وسريع في أي مكان في العالم يمكن الاستعانة بتطبيق Nord VPN . beIN SPORTS شاهد من هنا TOD TV شاهد من هنا stc tv شاهد من هنا Nord VPN اشترك الآن! جدول مباريات اليوم الأحد 6 ديسمبر \"06-12-2026\" دوري روشن السعودي - الجولة 10 \"مؤجل\" المباراة الموعد القنوات الناقلة بها - الخلودأ 16:40 السعودية،…",
-      "image": null,
-      "pubDate": "2026-12-06T21:00:00.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "8b47f6fb981e7f92",
-      "title": "نجم أسود الأطلس يعلق حذاءه نهاية الموسم",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%86%D8%AC%D9%85-%D8%A7%D9%94%D8%B3%D9%88%D8%AF-%D8%A7%D9%84%D8%A7%D9%94%D8%B7%D9%84%D8%B3-%D9%8A%D8%B9%D9%84%D9%82-%D8%AD%D8%B0%D8%A7%D8%A1%D9%87-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85/blt272b75932a10e7b5?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "اقتربت رحلة أحد أبرز لاعبي الكرة المغربية في الملاعب الأوروبية من محطتها الأخيرة، بعدما حسم نور الدين أمرابط موقفه من مواصلة اللعب، معلنًا أن الموسم الحالي سيكون الأخير في مسيرته الاحترافية، ليضع بذلك حدًا لمشوار امتد عبر عدة دوريات أوروبية وعربية.",
-      "body": "اقتربت رحلة أحد أبرز لاعبي الكرة المغربية في الملاعب الأوروبية من محطتها الأخيرة، بعدما حسم نور الدين أمرابط موقفه من مواصلة اللعب، معلنًا أن الموسم الحالي سيكون الأخير في مسيرته الاحترافية، ليضع بذلك حدًا لمشوار امتد عبر عدة دوريات أوروبية وعربية. وكشف أمرابط، لاعب أوتريخت الهولندي، في تصريحات لصحيفة “دي تيليجراف” الهولندية، عن قراره بإنهاء مسيرته مع نهاية الموسم الجاري، مرجحًا أن تكون هولندا المحطة الأخيرة في رحلته الكروية، بعدما بدأ مشواره الاحترافي هناك قبل سنوات طويلة. وقال اللاعب المغربي: “لقد بدأت في هولندا وسأنهي مسيرتي هنا على الأرجح بعد نهاية هذا الموسم”. ويستعد أمرابط، البالغ من العمر 39 عامًا، لإنهاء مسيرة تنقل خلالها بين عدد من الأندية والبطولات، بعدما بدأ رحلته مع فريق “إف سي أومنيوورلد”، المعروف حاليًا باسم ألمير سيتي، قبل الانتقال إلى فينلو ثم آيندهوفن. وشكلت الكرة الهولندية نقطة الانطلاق في مشواره، كما يرجح أن تكون مسرح ظهوره الأخير كلاعب محترف، في عودة تحمل دلالة خاصة بالنسبة إليه. وبعد تجربته في هولندا، خاض أمرابط محطات احترافية متنوعة خارجها، شملت جالطة سراي التركي ومالاجا الإسباني وواتفورد الإنجليزي، إلى جانب أيك أثينا اليوناني والوداد المغربي، قبل أن يعود إلى الدوري الهولندي عبر بوابة أوتريخت خلال الموسم الحالي. وخلال هذه الرحلة، خاض اللاعب تجارب في مدارس كرو…",
-      "image": null,
-      "pubDate": "2026-12-06T20:56:22.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
       "id": "0334c0ade4585925",
       "title": "Trump hits two incredible flukes in snooker final",
       "link": "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo?at_medium=RSS&at_campaign=rss",
@@ -484,100 +980,36 @@
       "region": "global"
     },
     {
-      "id": "4b2daabe85565ef9",
-      "title": "دي زيربي بعد تعادل آرسنال: أشعر بخيبة أمل.. ولا تنسوا أين كنا منذ شهرين",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%8A-%D8%B2%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%93%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D8%A7%D9%94%D8%B4%D8%B9%D8%B1-%D8%A8%D8%AE%D9%8A%D8%A8%D8%A9-%D8%A7%D9%94%D9%85%D9%84--%D9%88%D9%84%D8%A7-%D8%AA%D9%86%D8%B3%D9%88%D8%A7-%D8%A7%D9%94%D9%8A%D9%86-%D9%83%D9%86%D8%A7-%D9%85%D9%86%D8%B0-%D8%B4%D9%87%D8%B1%D9%8A%D9%86/blt887faa1bc8571a27?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "أبدى روبرتو دي زيربي مدرب توتنهام، خيبة أمله بعد التعادل أمام آرسنال (1-1) في ديربي شمال لندن، على ملعب توتنهام هوتسبير، مؤكدًا أن فريقه كان يستحق نتيجة أفضل بالنظر إلى الفرص التي صنعها والأداء الذي قدمه على مدار المباراة، مشددًا في الوقت نفسه على أن فريقه يسير في الاتجاه الصحيح رغم حاجته إلى المزي…",
-      "body": "أبدى روبرتو دي زيربي مدرب توتنهام، خيبة أمله بعد التعادل أمام آرسنال (1-1) في ديربي شمال لندن، على ملعب توتنهام هوتسبير، مؤكدًا أن فريقه كان يستحق نتيجة أفضل بالنظر إلى الفرص التي صنعها والأداء الذي قدمه على مدار المباراة، مشددًا في الوقت نفسه على أن فريقه يسير في الاتجاه الصحيح رغم حاجته إلى المزيد من الثبات والاستمرارية. وفرط توتنهام في فرصة تحقيق انتصار مهم على غريمه اللندني ، بعدما تقدم بهدف محمد قدوس في الشوط الأول، قبل أن يدرك آرسنال التعادل عن طريق جابرييل، رغم الخطورة الهجومية التي أظهرها أصحاب الأرض وإهدارهم عدة فرص محققة. وتحدث دي زيربي في تصريحات لشبكة \"سكاي سبورتس\" عقب المباراة، عن شعوره تجاه النتيجة، قائلًا: \"أشعر بخيبة أمل من النتيجة لأننا لعبنا بشكل جيد للغاية، لقد صنعنا فرصًا أكثر للتسجيل، نحن نسير في الاتجاه الصحيح، لا يمكننا أن ننسى من أين بدأنا قبل شهرين، فلنواصل العمل الجاد\". وتطرق المدرب الإيطالي إلى رد فعل الجماهير عقب نهاية المباراة، مؤكدًا تقديره للدعم الذي يحصل عليه الفريق منذ توليه المسؤولية، لكنه شدد على ضرورة ترجمة الأداء الجيد إلى نتائج مستمرة خلال المباريات المقبلة. وقال حسبما نقلت شبكة \" بي بي سي \": \"طوال فترة وجودي، كانت الجماهير لطيفة للغاية معنا، ومع اللاعبين، ومعي شخصيًا، علينا أن نظهر ثباتًا في بقية المباريات، لأنني أعلم أن مستوى لاعبي فريقي جيد…",
-      "image": null,
-      "pubDate": "2026-12-06T20:46:23.000Z",
+      "id": "de16a3eda497d041",
+      "title": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?",
+      "link": "https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/",
+      "summary": "We're used to getting hundreds of megabits per second from our broadband internet now, but what were things like at the turn of the millennium?",
+      "body": "We&#39;re used to getting hundreds of megabits per second from our broadband internet now, but what were things like at the turn of the millennium?",
+      "image": "https://www.engadget.com/img/gallery/broadband-speeds-in-2001-vs-2026-how-much-faster-are-they-25-years-later/l-intro-1796008245.jpg",
+      "pubDate": "2026-12-06T20:45:00.000Z",
       "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
       },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
+      "lang": "en",
+      "category": "technology",
+      "region": "global"
     },
     {
-      "id": "1465bbd0b46005d9",
-      "title": "ما القنوات الناقلة لمباراة الهلال والعين في دوري أبطال آسيا للنخبة 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%94%D8%A8%D8%B7%D8%A7%D9%84-%D8%A7%D9%93%D8%B3%D9%8A%D8%A7-%D9%84%D9%84%D9%86%D8%AE%D8%A8%D8%A9-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/bltee255b503ccdc403?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "كل ما تريد معرفته عن القنوات الناقلة لمباراة الهلال والعين في دوري أبطال آسيا للنخبة 2026-2027.. وكيف تشاهدها على الإنترنت؟",
-      "body": "كل ما تريد معرفته عن القنوات الناقلة لمباراة الهلال والعين في دوري أبطال آسيا للنخبة 2026-2027.. وكيف تشاهدها على الإنترنت؟ يحتضن ملعب المملكة أرينا مواجهة قوية بين الهلال والعين، ضمن منافسات الجولة السادسة من مرحلة الدوري في دوري أبطال آسيا للنخبة 2026-2027. وفي التقرير الآتي نستعرض موعد مباراة الهلال والعين ضمن منافسات الجولة السادسة من مرحلة الدوري في دوري أبطال آسيا للنخبة 2026-2027 والقنوات الناقلة والتشكيل المتوقع والترتيب وكل ما تريد معرفته. متى موعد مباراة الهلال والعين في دوري أبطال آسيا للنخبة 2026-2027؟ موعد مباراة الهلال والعين في دوري أبطال آسيا للنخبة 2026-2027 هو الإثنين 7 ديسمبر 2026 على استاد المملكة أرينا. وتنطلق صافرة البداية في التاسعة والربع مساءً (21:15) بتوقيت السعودية، العاشرة والربع مساءً (22:15) بتوقيت الإمارات. ما القنوات الناقلة لمباراة الهلال والعين في دوري أبطال آسيا للنخبة 2026-2027؟ حصلت شبكة قنوات بي إن سبورتس، على حقوق بث مباريات دوري أبطال آسيا للنخبة 2026-2027. وسوف تنقل المباراة عبر قناة بي إن سبورتس 1. كما يمكن مشاهدة المباراة عبر قنوات الكأس وتحديدًا قناة الكأس 6. من معلق مباراة الهلال والعين في دوري أبطال آسيا للنخبة 2026-2027؟ خصصت شبكة بي إن سبورتس حسن العيدروس، للتعليق على المباراة عبر beIN SPORTS 1. كما أنّ خليل البلوشي يُعلق على المبارا…",
-      "image": null,
-      "pubDate": "2026-12-06T20:36:00.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "d9f55e38fde6b992",
-      "title": "مورينيو يثير الجدل: ربما حسمت الليجا قبل أن تبدأ!",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%B1%D8%A8%D9%85%D8%A7-%D8%AD%D8%B3%D9%85%D8%AA-%D8%A7%D9%84%D9%84%D9%8A%D8%AC%D8%A7-%D9%82%D8%A8%D9%84-%D8%A7%D9%94%D9%86-%D8%AA%D8%A8%D8%AF%D8%A7%D9%94/blt02315b2f7660dbcf?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "فتح جوزيه مورينيو، بابًا واسعًا للتأويل بتصريح لافت عقب تعادل ريال مدريد مع أتلتيك بيلباو، بعدما تحدث عن سباق الدوري الإسباني بعبارة بدت متشائمة، قبل أن يؤكد تمسكه بالمنافسة ورفضه الاستسلام رغم اتساع الفارق مع برشلونة.",
-      "body": "فتح جوزيه مورينيو، بابًا واسعًا للتأويل بتصريح لافت عقب تعادل ريال مدريد مع أتلتيك بيلباو، بعدما تحدث عن سباق الدوري الإسباني بعبارة بدت متشائمة، قبل أن يؤكد تمسكه بالمنافسة ورفضه الاستسلام رغم اتساع الفارق مع برشلونة. وقال المدرب البرتغالي، خلال المؤتمر الصحفي الذي أعقب مواجهة الفريقين على ملعب سان ماميس، وانتهت بالتعادل 1-1، إن فريقه واجه ظروفًا صعبة بعدما اضطر إلى استكمال أكثر من ساعة بـ10 لاعبين، إثر طرد أوريليان تشواميني في الشوط الأول، لكنه أبدى فخره بما قدمه اللاعبون في ظل النقص العددي. وتطرق مورينيو إلى حظوظ ريال مدريد في سباق اللقب، بعدما اتسع الفارق مع برشلونة إلى 8 نقاط في بداية ديسمبر، معترفًا بصعوبة الموقف، لكنه رفض اعتبار المنافسة محسومة، قائلًا: “ربما يكون لقب الدوري قد حُسم قبل أن يبدأ، لكنني لا أقبل ذلك”. وأوضح مدرب ريال مدريد أن فريقه يملك 3 نقاط في يديه (يقصد الفوز على برشلونة في مواجهتهما)، بينما لا تزال هناك 5 نقاط أخرى يتعين تعويضها، وهي مهمة وصفها بالصعبة. وأضاف: ”الرياضيات هي الرياضيات، وكانت دائمًا دافعًا لي لتقديم كل ما لدي، في أفضل الظروف وأسوأها”. وشدد مورينيو على أن فريقه يمتلك مجموعة قوية وعقلية مميزة، مؤكدًا أنه سيواصل القتال حتى النهاية، كما فعل لاعبوه أمام أتلتيك بيلباو. وأشار إلى أن ريال مدريد يدرك أن الطريق لا يزال طويلًا، وأن تجاوز النقاط الخمس …",
-      "image": null,
-      "pubDate": "2026-12-06T20:34:24.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "d2596860b828e324",
-      "title": "ما القنوات الناقلة لمباراة القادسية والشمال في دوري أبطال آسيا للنخبة 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%94%D8%A8%D8%B7%D8%A7%D9%84-%D8%A7%D9%93%D8%B3%D9%8A%D8%A7-%D9%84%D9%84%D9%86%D8%AE%D8%A8%D8%A9-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt6f904f7f5726217b?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "كل ما تريد معرفته عن القنوات الناقلة لمباراة القادسية والشمال في دوري أبطال آسيا للنخبة 2026-2027.. وكيف تشاهدها على الإنترنت؟",
-      "body": "كل ما تريد معرفته عن القنوات الناقلة لمباراة القادسية والشمال في دوري أبطال آسيا للنخبة 2026-2027.. وكيف تشاهدها على الإنترنت؟ يحتضن ملعب الأمير محمد بن فهد مواجهة قوية بين القادسية والشمال، ضمن منافسات الجولة السادسة من مرحلة الدوري في دوري أبطال آسيا للنخبة 2026-2027. وفي التقرير الآتي نستعرض موعد مباراة القادسية والشمال ضمن منافسات الجولة السادسة من مرحلة الدوري في دوري أبطال آسيا للنخبة 2026-2027 والقنوات الناقلة والتشكيل المتوقع والترتيب وكل ما تريد معرفته. متى موعد مباراة القادسية والشمال في دوري أبطال آسيا للنخبة 2026-2027؟ موعد مباراة القادسية والشمال في دوري أبطال آسيا للنخبة 2026-2027 هو الإثنين 7 ديسمبر 2026 على استاد الأمير محمد بن فهد. وتنطلق صافرة البداية في السابعة مساءً (19:00) بتوقيت السعودية وقطر، الثامنة مساءً (20:00) بتوقيت الإمارات. ما القنوات الناقلة لمباراة القادسية والشمال في دوري أبطال آسيا للنخبة 2026-2027؟ حصلت شبكة قنوات بي إن سبورتس، على حقوق بث مباريات دوري أبطال آسيا للنخبة 2026-2027. وسوف تنقل المباراة عبر قناة بي إن سبورتس 1. كما يمكن مشاهدة المباراة عبر قنوات الكأس وتحديدًا قناة الكأس 5. من معلق مباراة القادسية والشمال في دوري أبطال آسيا للنخبة 2026-2027؟ خصصت شبكة بي إن سبورتس علي سعيد الكعبي، للتعليق على المباراة عبر beIN SPORTS 1. كما أنّ خالد …",
-      "image": null,
+      "id": "aff0e0e5e923cab0",
+      "title": "How to clear the cache on Instagram",
+      "link": "https://www.engadget.com/2334032/how-to-clear-cache-instagram/",
+      "summary": "If unchecked long enough, Instagram can eat up many gigabytes of storage. Here's how to clear IG's cache and that of its built-in web browser.",
+      "body": "If unchecked long enough, Instagram can eat up many gigabytes of storage. Here&#39;s how to clear IG&#39;s cache and that of its built-in web browser.",
+      "image": "https://www.engadget.com/img/gallery/how-to-clear-the-cache-on-instagram/l-intro-1796145478.jpg",
       "pubDate": "2026-12-06T20:30:00.000Z",
       "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
+        "name": "Engadget",
+        "homepage": "https://www.engadget.com/"
       },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "2087525c8f6c6c02",
-      "title": "سلاح مغربي مدمر.. مُرعب النصر يهدد الهلال في نخبة آسيا",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B3%D9%84%D8%A7%D8%AD-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%85%D8%AF%D9%85%D8%B1--%D9%85%D9%8F%D8%B1%D8%B9%D8%A8-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D9%86%D8%AE%D8%A8%D8%A9-%D8%A7%D9%93%D8%B3%D9%8A%D8%A7/blt3a1dfab65eef1893?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "رغم غياب النجم المغربي سفيان رحيمي عن مواجهة العين الإماراتي والهلال السعودي، فإن الخطورة الهجومية للفريق الضيف لن تختفي من ملعب \"المملكة أرينا\"، بعدما برز اسم مغربي آخر قادر على إزعاج دفاعات أصحاب الأرض، وهو الحسين رحيمي، الذي يطمح إلى مواصلة تألقه في دوري أبطال آسيا للنخبة وتكرار ما فعله أمام الن…",
-      "body": "رغم غياب النجم المغربي سفيان رحيمي عن مواجهة العين الإماراتي والهلال السعودي، فإن الخطورة الهجومية للفريق الضيف لن تختفي من ملعب \"المملكة أرينا\"، بعدما برز اسم مغربي آخر قادر على إزعاج دفاعات أصحاب الأرض، وهو الحسين رحيمي، الذي يطمح إلى مواصلة تألقه في دوري أبطال آسيا للنخبة وتكرار ما فعله أمام النصر السعودي. ويستضيف الهلال نظيره العين، مساء غد الإثنين، ضمن منافسات الجولة السادسة من مرحلة الدوري بالبطولة القارية، في مواجهة يدخلها الفريق الإماراتي بطموح تحقيق نتيجة إيجابية، مستندًا إلى قدرات مهاجمه المغربي الذي تحول إلى أحد أبرز أسلحته الهجومية خلال النسخة الحالية. ويحمل الحسين رحيمي ذكريات خاصة أمام الأندية السعودية، بعدما خطف الأضواء في المواجهة التي جمعت العين بالنصر في افتتاح مشوار الفريقين بالبطولة يوم 15 سبتمبر الماضي، عندما قاد فريقه لتحقيق انتصار عريض برباعية نظيفة على ملعب هزاع بن زايد. الحسين رحيمي.. كابوس النصر الذي ينتظر الهلال لم يكن انتصار العين على النصر مجرد نتيجة كبيرة، بل شهد تألقًا استثنائيًا للمهاجم المغربي، الذي افتتح التسجيل في الدقيقة 25، قبل أن يعود ويضيف هدفه الشخصي الثاني في الدقيقة 63، ليضع بصمته بقوة على واحدة من أبرز نتائج الفريق الإماراتي في البطولة. وأظهر الحسين رحيمي خلال تلك المواجهة قدرة واضحة على استغلال المساحات خلف المدافعين، والتحرك بذكاء داخل …",
-      "image": null,
-      "pubDate": "2026-12-06T20:29:59.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "6ecec2e092a327f2",
-      "title": "ما القنوات الناقلة لمباراة الوصل والاتحاد في دوري أبطال آسيا للنخبة 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%94%D8%A8%D8%B7%D8%A7%D9%84-%D8%A7%D9%93%D8%B3%D9%8A%D8%A7-%D9%84%D9%84%D9%86%D8%AE%D8%A8%D8%A9-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt6021bd1af558999e?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "كل ما تريد معرفته عن القنوات الناقلة لمباراة الوصل والاتحاد في دوري أبطال آسيا للنخبة 2026-2027.. وكيف تشاهدها على الإنترنت؟",
-      "body": "كل ما تريد معرفته عن القنوات الناقلة لمباراة الوصل والاتحاد في دوري أبطال آسيا للنخبة 2026-2027.. وكيف تشاهدها على الإنترنت؟ يحتضن ملعب زعبيل مواجهة قوية بين الوصل والاتحاد، ضمن منافسات الجولة السادسة من مرحلة الدوري في دوري أبطال آسيا للنخبة 2026-2027. وفي التقرير الآتي نستعرض موعد مباراة الوصل والاتحاد ضمن منافسات الجولة السادسة من مرحلة الدوري في دوري أبطال آسيا للنخبة 2026-2027 والقنوات الناقلة والتشكيل المتوقع والترتيب وكل ما تريد معرفته. متى موعد مباراة الوصل والاتحاد في دوري أبطال آسيا للنخبة 2026-2027؟ موعد مباراة الوصل والاتحاد في دوري أبطال آسيا للنخبة 2026-2027 هو الإثنين 7 ديسمبر 2026 على استاد زعبيل. وتنطلق صافرة البداية في السابعة مساءً (19:00) بتوقيت السعودية، الثامنة مساءً (20:00) بتوقيت الإمارات. ما القنوات الناقلة لمباراة الوصل والاتحاد في دوري أبطال آسيا للنخبة 2026-2027؟ حصلت شبكة قنوات بي إن سبورتس، على حقوق بث مباريات دوري أبطال آسيا للنخبة 2026-2027. وسوف تنقل المباراة عبر قناة بي إن سبورتس 2. كما يمكن مشاهدة المباراة عبر قنوات الكأس وتحديدًا قناة الكأس 6. من معلق مباراة الوصل والاتحاد في دوري أبطال آسيا للنخبة 2026-2027؟ خصصت شبكة بي إن سبورتس أحمد البلوشي، للتعليق على المباراة عبر beIN SPORTS 2. كما أنّ سمير اليعقوبي يُعلق على المباراة عبر قناة الكأس 6. be…",
-      "image": null,
-      "pubDate": "2026-12-06T20:26:00.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
+      "lang": "en",
+      "category": "technology",
+      "region": "global"
     },
     {
       "id": "76a7ae09407eac25",
@@ -594,86 +1026,6 @@
       "lang": "en",
       "category": "sports",
       "region": "global"
-    },
-    {
-      "id": "5403e7d2d6d6fc78",
-      "title": "موقع مدريدي يزلزل رواية العدالة في \"دوري نيجريرا الفاسد\".. برشلونة في قفص الاتهام!",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%82%D8%B9-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF%D9%8A-%D9%8A%D8%B2%D9%84%D8%B2%D9%84-%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D9%86%D9%8A%D8%AC%D8%B1%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D8%AF--%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%81%D9%8A-%D9%82%D9%81%D8%B5-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85/bltf967cb1b0b851028?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "أعاد طرد أوريليان تشواميني أمام أتلتيك بيلباو، فتح ملف القرارات التحكيمية المثيرة للجدل في الدوري الإسباني، بعدما كشفت إحصائية عن مفارقة لافتة بين ريال مدريد وبرشلونة، تتعلق بعدد الدقائق التي اضطر خلالها كل فريق إلى استكمال مبارياته منقوصًا، رغم الفارق الكبير في عدد المواجهات التي خاضها الناديان.",
-      "body": "أعاد طرد أوريليان تشواميني أمام أتلتيك بيلباو، فتح ملف القرارات التحكيمية المثيرة للجدل في الدوري الإسباني، بعدما كشفت إحصائية عن مفارقة لافتة بين ريال مدريد وبرشلونة، تتعلق بعدد الدقائق التي اضطر خلالها كل فريق إلى استكمال مبارياته منقوصًا، رغم الفارق الكبير في عدد المواجهات التي خاضها الناديان. وسلط موقع “ ديفنسا سنترال ” الإسباني، الذي وصف البطولة بـ”دوري نيجريرا الفاسد”، الضوء على هذه المقارنة، مشيرًا إلى أن ريال مدريد لعب 114 دقيقة بـ لاعبين خلال آخر 16 مباراة له في الدوري الإسباني، بينما لم تتجاوز حصيلة برشلونة 106 دقائق في آخر 154 مباراة بالبطولة أي بفارق 8 دقائق فقط، رغم خوض الفريق الكتالوني 138 مباراة إضافية خلال الفترة المقارنة. وبحسب الموقع، فإن 4 حالات طرد كانت وراء وصول ريال مدريد إلى هذه الحصيلة، بعدما تعرض كل من دين هويسن، وفينيسيوس جونيور، وجود بيلينجهام، وأوريليان تشواميني للطرد في مباريات مختلفة. ولفت الموقع إلى أن فريق جوزيه مورينيو شهد طرد أحد لاعبيه في ربع مبارياته بالدوري خلال الفترة التي تناولتها الإحصائية، وهو ما انعكس على عدد الدقائق التي خاضها الفريق بنقص عددي، لتتجاوز حصيلته إجمالي ما سجله برشلونة على مدار السنوات الأربع الماضية. وكان طرد تشواميني أمام أتلتيك بيلباو أحدث هذه الحالات، بعدما أشهر الحكم جارسيا فيردورا، البطاقة الحمراء في وجه لاعب الوسط الفر…",
-      "image": null,
-      "pubDate": "2026-12-06T20:18:44.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "40a987aada3806e7",
-      "title": "Watch: Bundesliga highlights",
-      "link": "https://www.bbc.co.uk/iplayer/episode/l00594sr?at_medium=RSS&at_campaign=rss",
-      "summary": "Watch highlights from matchday 12 in the Bundesliga.",
-      "body": null,
-      "image": null,
-      "pubDate": "2026-12-06T20:12:52.000Z",
-      "source": {
-        "name": "BBC Sport",
-        "homepage": "https://www.bbc.com/sport"
-      },
-      "lang": "en",
-      "category": "sports",
-      "region": "global"
-    },
-    {
-      "id": "835573b22c70aa30",
-      "title": "أرتيتا: نحن في ديسمبر وخسرنا مباراة واحدة فقط.. ولا يوجد أفضل من مواجهة الريال",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%94%D8%B1%D8%AA%D9%8A%D8%AA%D8%A7-%D9%85%D8%AF%D8%A7%D9%81%D8%B9%D9%8B%D8%A7-%D8%B9%D9%86-%D8%A7%D9%93%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%8A%D8%A7-%D9%84%D9%84%D8%B9%D8%AC%D8%A8--%D9%86%D8%AD%D9%86-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%88%D8%AE%D8%B3%D8%B1%D9%86%D8%A7-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D9%81%D9%82%D8%B7/bltef93c61a574c7ab5?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "دافع ميكيل أرتيتا مدرب آرسنال، عن نتائج فريقه خلال الفترة الأخيرة، عقب التعادل مع توتنهام (1-1)، مؤكدًا أن المنافسة في الدوري الإنجليزي الممتاز أصبحت أكثر صعوبة على جميع الفرق، رغم اعترافه بوجود جوانب تحتاج إلى التحسن من أجل استعادة الانتصارات.",
-      "body": "دافع ميكيل أرتيتا مدرب آرسنال، عن نتائج فريقه خلال الفترة الأخيرة، عقب التعادل مع توتنهام (1-1)، مؤكدًا أن المنافسة في الدوري الإنجليزي الممتاز أصبحت أكثر صعوبة على جميع الفرق، رغم اعترافه بوجود جوانب تحتاج إلى التحسن من أجل استعادة الانتصارات. واكتفى آرسنال بنقطة واحدة أمام توتنهام، على ملعب الأخير مساء اليوم الأحد، بعدما كان متأخرًا بهدف سجله محمد قدوس، قبل أن يدرك جابرييل التعادل، في مباراة شهدت إهدار أصحاب الأرض عدة فرص خطيرة. وهذا التعادل هو الخامس على التوالي لآرسنال في جميع البطولات ، بواقع 4 تعادلات متتالية في البريميرليج أمام نيوكاسل ومانشستر سيتي وبرينتفورد وتوتنهام، بجانب تعادل وحيد أمام بوروسيا دورتموند في دوري أبطال أوروبا. وتحدث أرتيتا في تصريحات لبرنامج \"ماتش أوف ذا داي\" على قناة \" بي بي سي \"، عن التعادل الخامس على التوالي، وما إذا كان يمثل مصدر قلق بالنسبة لفريقه، قائلًا: \"الأمر يعتمد على وجهة النظر، نحن نسعى للفوز في كل مباراة، وهذا ما يتطلب منا استعدادات مكثفة لكل مواجهة\". وأضاف: \"قد نركز على هذا الهدف، ولكن انظروا إلى ما يحدث في الدوري، فالفوز في مباريات كرة القدم يزداد صعوبة على الجميع\". وتابع مدرب آرسنال: \"بالنظر إلى بداية شهر أغسطس ومباراة الدرع الخيرية، نجد أننا خسرنا مباراة واحدة فقط، ونحن الآن في منتصف ديسمبر، يا للعجب! أريد أن أقدر الجهد والالتزام ومدى رغ…",
-      "image": null,
-      "pubDate": "2026-12-06T20:10:00.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "641add0d3cf7cdeb",
-      "title": "\"فشل ذريع ومباراة فوق طاقته\".. تقييم كارثي لحكم مباراة ريال مدريد وأتلتيك بيلباو",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D8%B4%D9%84-%D8%B0%D8%B1%D9%8A%D8%B9-%D9%88%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%81%D9%88%D9%82-%D8%B7%D8%A7%D9%82%D8%AA%D9%87--%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D9%83%D8%A7%D8%B1%D8%AB%D9%8A-%D9%84%D8%AD%D9%83%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%88%D8%A7%D9%94%D8%AA%D9%84%D8%AA%D9%8A%D9%83-%D8%A8%D9%8A%D9%84%D8%A8%D8%A7%D9%88/blt7ca5551014f514a5?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "حصل جارسيا فيردورا، حكم مباراة أتلتيك بيلباو وضيفه ريال مدريد (1/1)، على ملعب سان ماميس، اليوم الأحد، في الليجا، على تقييم كارثي.",
-      "body": "حصل جارسيا فيردورا، حكم مباراة أتلتيك بيلباو وضيفه ريال مدريد (1/1)، على ملعب سان ماميس، اليوم الأحد، في الليجا، على تقييم كارثي. وصعّد ريال مدريد، هجومه على منظومة التحكيم في الدوري الإسباني ، بعدما أثار طرد أوريلين تشواميني أمام أتلتيك بيلباو موجة جديدة من الجدل، لم تقتصر على مدى صحة القرار، بل امتدت إلى مقارنته بحالات سابقة يرى النادي أنها لم تحظَ بالمعاملة نفسها، في مشهد أعاد إلى الواجهة اتهامات \"القطط الخفية\" التي سبق أن أثارت ضجة واسعة. كما طالب ريال مدريد بالحصول على ركلة جزاء لصالح فينيسيوس جونيور، بعد لقطة مثيرة للجدل مع الحارس أوناي سيمون. من جانبها قالت شبكة \" أرشيفو فار \"، المختصة في الحالات التحكيمية، إن جارسيا فيردورا، فشل في إدارة اللقاء، ومنحته تقييما كارثيا بلغ درجة واحدة فقط من 10 درجات. وقالت: \"المعايير: فشل ذريع لجارسيا فيردورا في مباراة أتلتيك بيلباو وريال مدريد الحماسية، والتي كانت فوق طاقته\". ناقش الموضوعات والأخبار بشكل أعمق في منتديات كووورة وتابعت: \"حكم دولي آخر يتراجع أداؤه بشكل ملحوظ، وكان اليوم أسوأ من بوسكيتس فيرير. كان من المستحيل أن يسوء أداؤه في الشوط الأول\". وزاد: \"بدأ بتوزيع البطاقات الصفراء مبكراً، وهو أمر شائع لمن يدير مباراة حماسية، لكن هذا النهج ينطوي على مخاطرة: إذ يُخفض مستوى الأداء، مما يضطره إلى الاستمرار في استخدام البطاقات. وهذا ما حدث …",
-      "image": null,
-      "pubDate": "2026-12-06T20:08:25.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
-      "id": "b89704bb03f87f67",
-      "title": "958 صفحة تفضح أسرار مانشستر سيتي.. عقود وهمية وملايين مخفية واتهامات بالخداع",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/958-%D8%B5%D9%81%D8%AD%D8%A9-%D8%AA%D9%81%D8%B6%D8%AD-%D8%A7%D9%94%D8%B3%D8%B1%D8%A7%D8%B1-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A--%D8%B9%D9%82%D9%88%D8%AF-%D9%88%D9%87%D9%85%D9%8A%D8%A9-%D9%88%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%85%D8%AE%D9%81%D9%8A%D8%A9-%D9%88%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%AE%D8%AF%D8%A7%D8%B9/bltebb0b3e556030167?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "لم تعد قضية مانشستر سيتي مع رابطة الدوري الإنجليزي الممتاز مجرد خلاف حول تفسير اللوائح المالية أو نزاع قانوني بشأن عقود الرعاية، بعدما خرجت إلى العلن تفاصيل صادمة تكشف عن كواليس واحدة من أكثر القضايا إثارة للجدل في تاريخ كرة القدم الإنجليزية.",
-      "body": "لم تعد قضية مانشستر سيتي مع رابطة الدوري الإنجليزي الممتاز مجرد خلاف حول تفسير اللوائح المالية أو نزاع قانوني بشأن عقود الرعاية، بعدما خرجت إلى العلن تفاصيل صادمة تكشف عن كواليس واحدة من أكثر القضايا إثارة للجدل في تاريخ كرة القدم الإنجليزية. فبعد أشهر من صدور حكم اللجنة المستقلة، ظهرت الوثيقة الكاملة التي تتجاوز 958 صفحة، لتكشف عن اتهامات خطيرة طالت شخصيات بارزة داخل النادي، من بينها رئيس مجلس الإدارة خلدون المبارك، والرئيس التنفيذي فيران سوريانو، وعضو مجلس الإدارة غير التنفيذي سايمون بيرس. وتضمنت الوثيقة تفاصيل مخطط تمويل مموه، قيل إنه ساعد النادي على تضخيم موارده المالية بنحو 920 مليون جنيه إسترليني، عبر عقود رعاية قُدرت قيمتها بأكثر من 830 مليون جنيه إسترليني، إلى جانب نفقات أخرى مخفية بلغت 90 مليون جنيه إسترليني، ارتبطت بعقود المدير الفني السابق روبرتو مانشيني والنجم الإيفواري السابق يايا توريه. ولم تتوقف المفاجآت عند الأرقام المالية، إذ وجهت اللجنة اتهامات مباشرة لبعض مسؤولي النادي بعدم الصدق خلال الإدلاء بشهاداتهم، كما تحدثت عن محاولات متكررة لعرقلة التحقيق وإحباطه. ورغم خطورة ما ورد في الوثيقة، يواصل مانشستر سيتي رفض الاتهامات، مؤكداً أن الحكم يتضمن أخطاء جوهرية تتعلق بالقانون والمبادئ والحقائق، وأنه غير سليم، وذلك حسبما أفادت شبكة \" بي بي سي سبورت \" . وبينما يستعد النادي …",
-      "image": null,
-      "pubDate": "2026-12-06T20:08:21.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
     },
     {
       "id": "383384a108ebdf1e",
@@ -724,22 +1076,6 @@
       "region": "global"
     },
     {
-      "id": "1f910f998730c835",
-      "title": "ليس لامين أو بيدري أو رافينيا!.. إنييستا  يكشف اللاعب الذي يتمنى تدريبه",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D8%B3-%D9%84%D8%A7%D9%85%D9%8A%D9%86-%D8%A7%D9%94%D9%88-%D8%A8%D9%8A%D8%AF%D8%B1%D9%8A-%D8%A7%D9%94%D9%88-%D8%B1%D8%A7%D9%81%D9%8A%D9%86%D9%8A%D8%A7--%D8%A7%D9%95%D9%86%D9%8A%D9%8A%D8%B3%D8%AA%D8%A7-%D9%8A%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%B0%D9%8A-%D9%8A%D8%AA%D9%85%D9%86%D9%89-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%87/blt56a8f91b83f27677?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "بعد مسيرة أسطورية حصد خلالها جميع الألقاب الممكنة بقميصي برشلونة والمنتخب الإسباني، بدأ أندريس إنييستا فصلًا جديدًا في مشواره الكروي، لكن هذه المرة من مقاعد التدريب، بعدما اتجه إلى دبي لخوض تجربته الأولى في عالم الإدارة الفنية، ساعيًا إلى اكتساب الخبرة واستكمال تأهيله التدريبي تمهيدًا لخطوات أكبر ف…",
-      "body": "بعد مسيرة أسطورية حصد خلالها جميع الألقاب الممكنة بقميصي برشلونة والمنتخب الإسباني، بدأ أندريس إنييستا فصلًا جديدًا في مشواره الكروي، لكن هذه المرة من مقاعد التدريب، بعدما اتجه إلى دبي لخوض تجربته الأولى في عالم الإدارة الفنية، ساعيًا إلى اكتساب الخبرة واستكمال تأهيله التدريبي تمهيدًا لخطوات أكبر في مسيرته. وسلطت صحيفة “ ماركا ” الإسبانية الضوء على تجربة نجم خط الوسط السابق، خلال مقابلة أجرتها معه على هامش بطولة “كأس إنييستا سوليس”، إذ تحدث عن مرحلته الجديدة، موضحًا أنه لا يزال في رحلة التعلم، ويخوض خلال العام الحالي دورة التدريب الاحترافية “PRO”، التي تمثل المرحلة الأخيرة من مساره التأهيلي للحصول على أعلى رخص التدريب. وخلال المقابلة، خضع إنييستا لاختبار قصير تضمن مجموعة من الأسئلة المتعلقة بكرة القدم واختياراته الشخصية، وكان من بينها سؤال عن اللاعب الحالي الذي يرغب في تدريبه إذا أتيحت له الفرصة. ولم يحتج النجم الإسباني السابق إلى وقت طويل للتفكير قبل أن يختار لاعب برشلونة فيرمين لوبيز، في إجابة عكست إعجابه بما يقدمه لاعب الوسط الشاب داخل الملعب. وقال إنييستا ردًا على سؤال بشأن اللاعب الذي يتمنى تدريبه: “فيرمين”، ليمنح نجم برشلونة إشادة خاصة من أحد أبرز لاعبي خط الوسط في تاريخ النادي الكتالوني. ويتميز فيرمين بالحيوية والاندفاع والقدرة على الوصول إلى منطقة جزاء المنافسين، إلى جانب …",
-      "image": null,
-      "pubDate": "2026-12-06T20:00:08.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
-    },
-    {
       "id": "0644380d7975044f",
       "title": "Don't throw away your old security cameras – use them to deter burglars instead",
       "link": "https://www.engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars/",
@@ -770,22 +1106,6 @@
       "lang": "en",
       "category": "sports",
       "region": "global"
-    },
-    {
-      "id": "65a360fc18a04b96",
-      "title": "فاجعة تهز الملاعب المغربية.. وفاة لاعب إيفواري بسكتة قلبية أثناء مباراة رسمية",
-      "link": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D8%A7%D8%AC%D8%B9%D8%A9-%D8%AA%D9%87%D8%B2-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9--%D9%88%D9%81%D8%A7%D8%A9-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%95%D9%8A%D9%81%D9%88%D8%A7%D8%B1%D9%8A-%D8%A8%D8%B3%D9%83%D8%AA%D8%A9-%D9%82%D9%84%D8%A8%D9%8A%D8%A9-%D8%A7%D9%94%D8%AB%D9%86%D8%A7%D8%A1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9/blta6077af2c9b36989?utm_medium=feed&utm_id=6p5bsxot7te8yick&utm_source_platform=none&utm_source=none_ar",
-      "summary": "خيّم الحزن والأسى على الأوساط الرياضية المغربية، اليوم الأحد، عقب إعلان نادي رجاء بني ملال وفاة لاعبه الإيفواري تينيبون سيندو يو المعروف باسم \"سيندو\"، عن عمر ناهز 26 عاماً، إثر تعرضه لسكتة قلبية مفاجئة أثناء مشاركته في مباراة فريقه أمام مضيفه شباب هوارة.",
-      "body": "خيّم الحزن والأسى على الأوساط الرياضية المغربية، اليوم الأحد، عقب إعلان نادي رجاء بني ملال وفاة لاعبه الإيفواري تينيبون سيندو يو المعروف باسم \"سيندو\"، عن عمر ناهز 26 عاماً، إثر تعرضه لسكتة قلبية مفاجئة أثناء مشاركته في مباراة فريقه أمام مضيفه شباب هوارة. وجرت المواجهة على أرضية ملعب شباب هوارة ضمن منافسات الجولة التاسعة من بطولة القسم الوطني هواة (الدرجة الثالثة)، وهي المباراة التي انتهت بخسارة الفريق الملالي بهدف دون رد، قبل أن تطغى الفاجعة الإنسانية على كل تفاصيل اللقاء. تفاصيل اللحظات الأخيرة والبيان الرسمي للنادي وفقاً للمعطيات الرسمية التي أعلنها نادي رجاء بني ملال عبر صفحته الرسمية، سقط اللاعب الإيفواري مغشياً عليه بشكل مفاجئ فوق أرضية الملعب خلال مجريات المباراة. وتدخلت الطواقم الطبية على وجه السرعة لتقديم الإسعافات الأولية ونقل اللاعب إلى المستشفى بمدينة هوارة من أجل إخضاعه للفحوص والتدخلات الطبية اللازمة، غير أنه فارق الحياة متأثراً بالسكتة القلبية رغم كافة المحاولات الطبية لإنقاذه. ناقش الموضوعات والأخبار بشكل أعمق في منتديات كووورة وجاء في نص البلاغ الرسمي الصادر عن النادي الملالي: \"ببالغ الحزن والأسى، تلقينا نبأ وفاة اللاعب الإيفواري سيندو، الذي وافته المنية إثر سكتة قلبية، بعدما سقط أرضاً خلال المباراة التي تجمع بين رجاء بني ملال وشباب هوارة. وقد جرى نقله على وجه السر…",
-      "image": null,
-      "pubDate": "2026-12-06T19:35:00.000Z",
-      "source": {
-        "name": "Kooora",
-        "homepage": "https://www.kooora.com/"
-      },
-      "lang": "ar",
-      "category": "sports",
-      "region": "mena"
     },
     {
       "id": "015ad6e8013a110c",
@@ -843,22 +1163,6 @@
       "body": null,
       "image": null,
       "pubDate": "2026-12-06T19:26:15.000Z",
-      "source": {
-        "name": "BBC Sport",
-        "homepage": "https://www.bbc.com/sport"
-      },
-      "lang": "en",
-      "category": "sports",
-      "region": "global"
-    },
-    {
-      "id": "1189754d0d54885d",
-      "title": "O'Neill content with NI's Euro 2028 qualifying group",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
-      "summary": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal.",
-      "body": null,
-      "image": null,
-      "pubDate": "2026-12-06T19:25:38.000Z",
       "source": {
         "name": "BBC Sport",
         "homepage": "https://www.bbc.com/sport"
@@ -932,13 +1236,13 @@
       "region": "global"
     },
     {
-      "id": "c150df46c153dd9f",
-      "title": "Emotional Verstappen passes Piastri for thrilling win",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
+      "id": "6471e5a88e8a9b1f",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
       "body": null,
       "image": null,
-      "pubDate": "2026-12-06T18:45:30.000Z",
+      "pubDate": "2026-12-06T18:46:09.000Z",
       "source": {
         "name": "BBC Sport",
         "homepage": "https://www.bbc.com/sport"
@@ -1236,99 +1540,19 @@
       "region": "global"
     },
     {
-      "id": "05aa2ada4bf5bdd0",
-      "title": "3 easy smart home gadget upgrades you can set up in one day",
-      "link": "https://www.engadget.com/2333741/smart-home-gadget-upgrades-setup-in-one-day/",
-      "summary": "These quick and relatively painless house upgrades can make a big difference when it comes to convenience and safety.",
-      "body": "These quick and relatively painless house upgrades can make a big difference when it comes to convenience and safety.",
-      "image": "https://www.engadget.com/img/gallery/3-easy-smart-home-gadget-upgrades-you-can-set-up-in-one-day/l-intro-1796232604.jpg",
-      "pubDate": "2026-12-06T16:30:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "fa875caf41b171ba",
-      "title": "What your old Android phone is actually worth (and where to sell it)",
-      "link": "https://www.engadget.com/2333701/android-phone-how-much-its-worth-where-to-sell/",
-      "summary": "Wondering what that old Android in your drawer could fetch? See what popular Samsung and Pixel phones sell for and where to sell or trade in yours.",
-      "body": "Wondering what that old Android in your drawer could fetch? See what popular Samsung and Pixel phones sell for and where to sell or trade in yours.",
-      "image": "https://www.engadget.com/img/gallery/what-your-old-android-phone-is-actually-worth-and-where-to-sell-it/l-intro-1796229820.jpg",
-      "pubDate": "2026-12-06T16:15:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "f34db75c5a4f30af",
-      "title": "Wilson to face O'Sullivan in mouth-watering Masters tie",
-      "link": "https://www.bbc.co.uk/sport/snooker/articles/cw30gr3ge4zpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Reigning champion Kyren Wilson will begin the defence of his Masters title with a mouth-watering first-round encounter against record eight-time winner Ronnie O'Sullivan.",
+      "id": "8acd7c8dc1325c0a",
+      "title": "Trump defeats Wu to claim third UK title",
+      "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+      "summary": "Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and he simply ignored it.",
       "body": null,
       "image": null,
-      "pubDate": "2026-12-06T15:30:08.000Z",
+      "pubDate": "2026-12-06T16:27:23.000Z",
       "source": {
         "name": "BBC Sport",
         "homepage": "https://www.bbc.com/sport"
       },
       "lang": "en",
       "category": "sports",
-      "region": "global"
-    },
-    {
-      "id": "3cf5c34ef671a2cf",
-      "title": "How to use one-handed mode on your smartphone",
-      "link": "https://www.engadget.com/2333653/how-to-use-one-handed-mode-smartphone/",
-      "summary": "Learn how to use Reachability, the one-handed keyboard and other built-in settings to bring your screen closer to your thumb and make your phone easier to use.",
-      "body": "Learn how to use Reachability, the one-handed keyboard and other built-in settings to bring your screen closer to your thumb and make your phone easier to use.",
-      "image": "https://www.engadget.com/img/gallery/how-to-use-one-handed-mode-on-your-smartphone/l-intro-1796227052.jpg",
-      "pubDate": "2026-12-06T15:30:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "82377224495e6627",
-      "title": "Here's when keeping your old printer just isn't worth it anymore",
-      "link": "https://www.engadget.com/2333487/when-keeping-old-printer-not-worth-it/",
-      "summary": "Sometimes, a quick fix will keep a printer's early retirement at bay - but it's also important to know when an old printer has outstayed its welcome.",
-      "body": "Sometimes, a quick fix will keep a printer&#39;s early retirement at bay - but it&#39;s also important to know when an old printer has outstayed its welcome.",
-      "image": "https://www.engadget.com/img/gallery/heres-when-keeping-your-old-printer-just-isnt-worth-it-anymore/l-intro-1796155707.jpg",
-      "pubDate": "2026-12-06T15:00:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "79caa56f3e9f6d69",
-      "title": "Is your old Kindle still getting updates? Here's how to check",
-      "link": "https://www.engadget.com/2333625/check-old-kindle-for-updates/",
-      "summary": "Amazon sets a security update end date for every Kindle model. Find your generation, compare it with Amazon's dates and learn how to update over Wi-Fi or USB.",
-      "body": "Amazon sets a security update end date for every Kindle model. Find your generation, compare it with Amazon&#39;s dates and learn how to update over Wi-Fi or USB.",
-      "image": "https://www.engadget.com/img/gallery/is-your-old-kindle-still-getting-updates-heres-how-to-check/l-intro-1796217185.jpg",
-      "pubDate": "2026-12-06T14:45:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
       "region": "global"
     },
     {
@@ -1348,86 +1572,6 @@
       "region": "global"
     },
     {
-      "id": "5e012d3bed159ec2",
-      "title": "How to properly clean a keyboard",
-      "link": "https://www.engadget.com/2333604/how-to-clean-keyboard/",
-      "summary": "Regular cleaning helps any keyboard last longer. Find the right tools and steps for laptop, membrane and mechanical models, from quick wipes to keycap soaks.",
-      "body": "Regular cleaning helps any keyboard last longer. Find the right tools and steps for laptop, membrane and mechanical models, from quick wipes to keycap soaks.",
-      "image": "https://www.engadget.com/img/gallery/how-to-properly-clean-a-keyboard/l-intro-1796216579.jpg",
-      "pubDate": "2026-12-06T14:30:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "447ae8b42e34988b",
-      "title": "5 tips to keep your solar panels working efficiently this winter",
-      "link": "https://www.engadget.com/2333551/tips-to-keep-solar-panels-working-this-winter/",
-      "summary": "Less daylight and more inclement weather makes solar harder in the winter.",
-      "body": "Less daylight and more inclement weather makes solar harder in the winter.",
-      "image": "https://www.engadget.com/img/gallery/5-tips-to-keep-your-solar-panels-working-efficiently-this-winter/l-intro-1796227441.jpg",
-      "pubDate": "2026-12-06T14:15:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "4d0bb7ec987bf652",
-      "title": "Four reasons why you might want to rethink building your own server",
-      "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
-      "summary": "Rising hardware costs are making this decision trickier than it used to be.",
-      "body": "Rising hardware costs are making this decision trickier than it used to be.",
-      "image": "https://www.engadget.com/img/gallery/four-reasons-why-you-might-want-to-rethink-building-your-own-server/l-intro-1796226167.jpg",
-      "pubDate": "2026-12-06T14:00:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "a264a160d53a62e9",
-      "title": "How to stop Outlook from syncing your personal data to Microsoft Cloud",
-      "link": "https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/",
-      "summary": "Keeping your information off of Microsoft Cloud servers when you use Outlook is doable, for the most part. Here's how.",
-      "body": "Keeping your information off of Microsoft Cloud servers when you use Outlook is doable, for the most part. Here&#39;s how.",
-      "image": "https://www.engadget.com/img/gallery/how-to-stop-outlook-from-syncing-your-personal-data-to-microsoft-cloud/l-intro-1796225216.jpg",
-      "pubDate": "2026-12-06T13:45:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "e105429be9ed189f",
-      "title": "How to use portable solar panels to charge your laptop and other devices",
-      "link": "https://www.engadget.com/2333012/how-to-charge-laptop-devices-with-portable-solar-panels/",
-      "summary": "Heading off the grid with a laptop in tow? Portable solar panels can help keep it powered, though there's more to it than plugging in and hoping for sun.",
-      "body": "Heading off the grid with a laptop in tow? Portable solar panels can help keep it powered, though there&#39;s more to it than plugging in and hoping for sun.",
-      "image": "https://www.engadget.com/img/gallery/how-to-use-portable-solar-panels-to-charge-your-laptop-and-other-devices/l-intro-1796162051.jpg",
-      "pubDate": "2026-12-06T13:15:00.000Z",
-      "source": {
-        "name": "Engadget",
-        "homepage": "https://www.engadget.com/"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
       "id": "49cb40a963406458",
       "title": "Scientists invent a molecular 'glue' to help restore viability of aging eggs",
       "link": "https://www.livescience.com/health/reproductive-health/scientists-invent-a-molecular-glue-to-help-restore-viability-of-aging-eggs",
@@ -1441,22 +1585,6 @@
       },
       "lang": "en",
       "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "f62f16da003a21cd",
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-      "body": null,
-      "image": null,
-      "pubDate": "2026-12-06T12:58:27.000Z",
-      "source": {
-        "name": "BBC Sport",
-        "homepage": "https://www.bbc.com/sport"
-      },
-      "lang": "en",
-      "category": "sports",
       "region": "global"
     },
     {
@@ -1803,86 +1931,6 @@
       "body": null,
       "image": null,
       "pubDate": "2026-12-06T00:41:29.000Z",
-      "source": {
-        "name": "BBC Sport",
-        "homepage": "https://www.bbc.com/sport"
-      },
-      "lang": "en",
-      "category": "sports",
-      "region": "global"
-    },
-    {
-      "id": "93a94e213ec89db9",
-      "title": "Chelsea impress in victory over 10-man Liverpool",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
-      "body": null,
-      "image": null,
-      "pubDate": "2026-12-05T22:45:10.000Z",
-      "source": {
-        "name": "BBC Sport",
-        "homepage": "https://www.bbc.com/sport"
-      },
-      "lang": "en",
-      "category": "sports",
-      "region": "global"
-    },
-    {
-      "id": "b55ef21ed4a7256b",
-      "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
-      "summary": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
-      "body": null,
-      "image": null,
-      "pubDate": "2026-12-05T22:39:11.000Z",
-      "source": {
-        "name": "BBC Sport",
-        "homepage": "https://www.bbc.com/sport"
-      },
-      "lang": "en",
-      "category": "sports",
-      "region": "global"
-    },
-    {
-      "id": "8e4dca36b42e4b15",
-      "title": "Foden future uncertain at Man City - Sunday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Phil Foden faces a battle for his Manchester City future, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
-      "body": null,
-      "image": null,
-      "pubDate": "2026-12-05T21:55:54.000Z",
-      "source": {
-        "name": "BBC Sport",
-        "homepage": "https://www.bbc.com/sport"
-      },
-      "lang": "en",
-      "category": "sports",
-      "region": "global"
-    },
-    {
-      "id": "97db380b78152f6a",
-      "title": "Leicester put five past non-league Dover to reach third round",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
-      "summary": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
-      "body": null,
-      "image": null,
-      "pubDate": "2026-12-05T20:10:12.000Z",
-      "source": {
-        "name": "BBC Sport",
-        "homepage": "https://www.bbc.com/sport"
-      },
-      "lang": "en",
-      "category": "sports",
-      "region": "global"
-    },
-    {
-      "id": "5948f0279cc1625b",
-      "title": "Pochettino credits players after 'tough' day",
-      "link": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
-      "body": null,
-      "image": null,
-      "pubDate": "2026-12-05T19:40:41.000Z",
       "source": {
         "name": "BBC Sport",
         "homepage": "https://www.bbc.com/sport"
@@ -2612,22 +2660,6 @@
       "region": "global"
     },
     {
-      "id": "846e8b10c9f3c45c",
-      "title": "Lenovo Coupon Codes: 15% Off in December 2026",
-      "link": "https://www.wired.com/story/lenovo-coupon-code/",
-      "summary": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
-      "body": null,
-      "image": null,
-      "pubDate": "2026-12-04T06:00:00.000Z",
-      "source": {
-        "name": "Wired",
-        "homepage": "https://www.wired.com/feed/rss"
-      },
-      "lang": "en",
-      "category": "technology",
-      "region": "global"
-    },
-    {
       "id": "ba1daf3612cdf4b6",
       "title": "Hoka Coupon Codes: 30% Off in December 2026",
       "link": "https://www.wired.com/story/hoka-coupon-code/",
@@ -2657,6 +2689,22 @@
       },
       "lang": "en",
       "category": "general",
+      "region": "global"
+    },
+    {
+      "id": "846e8b10c9f3c45c",
+      "title": "Lenovo Coupon Codes: 15% Off in December 2026",
+      "link": "https://www.wired.com/story/lenovo-coupon-code/",
+      "summary": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
+      "body": null,
+      "image": null,
+      "pubDate": "2026-12-04T06:00:00.000Z",
+      "source": {
+        "name": "Wired",
+        "homepage": "https://www.wired.com/feed/rss"
+      },
+      "lang": "en",
+      "category": "technology",
       "region": "global"
     },
     {
@@ -3332,10 +3380,10 @@
       "region": "global"
     },
     {
-      "id": "1cb8608ff8773f72",
-      "title": "SteelSeries Coupon Codes: 15% Off in December 2026",
-      "link": "https://www.wired.com/story/steelseries-coupon-code/",
-      "summary": "Unlock exclusive discounts on SteelSeries' award-winning gaming headsets, keyboards, and accessories.",
+      "id": "3b7be7ad63dcff12",
+      "title": "20% Off Sephora Promo Code | December 2026",
+      "link": "https://www.wired.com/story/sephora-promo-code/",
+      "summary": "Earn more points on skincare purchases when you use our Sephora coupon.",
       "body": null,
       "image": null,
       "pubDate": "2026-12-03T06:00:00.000Z",
@@ -3348,10 +3396,10 @@
       "region": "global"
     },
     {
-      "id": "4628b4680eacc725",
-      "title": "Meta Quest Promo Codes and Coupons for December 2026",
-      "link": "https://www.wired.com/story/meta-quest-promo-code/",
-      "summary": "Experience cutting-edge VR and save up to 20% with coupons for the latest games, Meta Quest 3, Ray-Ban AI glasses, and more deals.",
+      "id": "45ec93f8d63208b2",
+      "title": "Bose Promo Code: 40% Off for December 2026",
+      "link": "https://www.wired.com/story/bose-coupon-code/",
+      "summary": "Get at least 40% off headphones, speakers, soundbars, and other audio products from Bose.",
       "body": null,
       "image": null,
       "pubDate": "2026-12-03T06:00:00.000Z",
@@ -3360,14 +3408,14 @@
         "homepage": "https://www.wired.com/feed/rss"
       },
       "lang": "en",
-      "category": "technology",
+      "category": "general",
       "region": "global"
     },
     {
-      "id": "45ec93f8d63208b2",
-      "title": "Bose Promo Code: 40% Off for December 2026",
-      "link": "https://www.wired.com/story/bose-coupon-code/",
-      "summary": "Get at least 40% off headphones, speakers, soundbars, and other audio products from Bose.",
+      "id": "1cb8608ff8773f72",
+      "title": "SteelSeries Coupon Codes: 15% Off in December 2026",
+      "link": "https://www.wired.com/story/steelseries-coupon-code/",
+      "summary": "Unlock exclusive discounts on SteelSeries' award-winning gaming headsets, keyboards, and accessories.",
       "body": null,
       "image": null,
       "pubDate": "2026-12-03T06:00:00.000Z",
@@ -3396,10 +3444,10 @@
       "region": "global"
     },
     {
-      "id": "3b7be7ad63dcff12",
-      "title": "20% Off Sephora Promo Code | December 2026",
-      "link": "https://www.wired.com/story/sephora-promo-code/",
-      "summary": "Earn more points on skincare purchases when you use our Sephora coupon.",
+      "id": "4628b4680eacc725",
+      "title": "Meta Quest Promo Codes and Coupons for December 2026",
+      "link": "https://www.wired.com/story/meta-quest-promo-code/",
+      "summary": "Experience cutting-edge VR and save up to 20% with coupons for the latest games, Meta Quest 3, Ray-Ban AI glasses, and more deals.",
       "body": null,
       "image": null,
       "pubDate": "2026-12-03T06:00:00.000Z",
@@ -3408,7 +3456,7 @@
         "homepage": "https://www.wired.com/feed/rss"
       },
       "lang": "en",
-      "category": "general",
+      "category": "technology",
       "region": "global"
     },
     {
@@ -4081,22 +4129,6 @@
       },
       "lang": "en",
       "category": "technology",
-      "region": "global"
-    },
-    {
-      "id": "1a67f6f09616f8ca",
-      "title": "Oreo Truffles",
-      "link": "https://www.delish.com/cooking/recipe-ideas/a48823/oreo-truffles-recipe/",
-      "summary": "",
-      "body": null,
-      "image": "https://hips.hearstapps.com/hmg-prod/images/d15dde2e-9aa7-4e25-86be-760da921348a.jpg",
-      "pubDate": "2026-12-01T17:07:00.000Z",
-      "source": {
-        "name": "Delish",
-        "homepage": "https://www.delish.com/rss/all.xml/"
-      },
-      "lang": "en",
-      "category": "general",
       "region": "global"
     },
     {
@@ -5627,22 +5659,6 @@
       "body": null,
       "image": "https://images.skynewsarabia.com/images/v1/2026/11/20/1905997/95/53/1-1905997.jpg",
       "pubDate": "2026-11-20T07:45:23.000Z",
-      "source": {
-        "name": "Sky News Arabia Varieties",
-        "homepage": "https://www.skynewsarabia.com/varieties"
-      },
-      "lang": "ar",
-      "category": "lifestyle",
-      "region": "gulf"
-    },
-    {
-      "id": "9b1804bdc41039a0",
-      "title": "\"قبعة طائشة\" تقتل أشهر فرس نهر في العالم",
-      "link": "https://www.skynewsarabia.com/varieties/1905915-%D9%82%D8%A8%D8%B9%D8%A9-%D8%B7%D8%A7%D8%A6%D8%B4%D8%A9-%D8%AA%D9%82%D8%AA%D9%84-%D8%A3%D8%B4%D9%87%D8%B1-%D9%81%D8%B1%D8%B3-%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
-      "summary": "أعلنت حديقة حيوان سينسيناتي الأميركية، الخميس، نفوق أنثى فرس النهر الشهيرة \"فيونا\"، بعد أيام من ابتلاعها قبعة أحد الزوار.",
-      "body": null,
-      "image": "https://images.skynewsarabia.com/images/v1/2026/11/20/1905914/95/53/1-1905914.jpg",
-      "pubDate": "2026-11-19T23:07:06.000Z",
       "source": {
         "name": "Sky News Arabia Varieties",
         "homepage": "https://www.skynewsarabia.com/varieties"
